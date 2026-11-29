@@ -1,26 +1,54 @@
 {
-  "lastAttemptAt": "2026-11-28T15:05:39Z",
-  "dailyUpdatedAt": "2026-11-28T15:05:39Z",
+  "lastAttemptAt": "2026-11-29T15:07:02Z",
+  "dailyUpdatedAt": "2026-11-29T15:07:02Z",
   "weeklyUpdatedAt": "2026-11-23T17:27:57Z",
   "status": {
-    "state": "partial",
-    "message": "部分来源失败或处于冷却期；可用来源继续更新，样本覆盖不完整。",
+    "state": "ok",
+    "message": "公开元数据刷新成功；精选综述独立维护。",
     "sourceResults": [
       {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-11-28T15:05:39Z"
+        "lastAttemptAt": "2026-11-29T15:07:02Z"
       },
       {
         "source": "arXiv",
-        "state": "error",
-        "message": "HTTPError: HTTP Error 406: Not Acceptable",
-        "lastAttemptAt": "2026-11-28T15:05:39Z"
+        "state": "ok",
+        "count": 200,
+        "lastAttemptAt": "2026-11-29T15:07:02Z"
       }
     ]
   },
   "daily": [
+    {
+      "id": "epmc:PMC:PMC13812367",
+      "title": "Digital governance of generative AI in higher education: authentic assessment as a pathway to student engagement and educational equity",
+      "url": "https://europepmc.org/article/PMC/PMC13812367",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "recordPublishedAt": "2026-11-28",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
+      "theme": "education",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:PMC:PMC13812367",
+          "source": "Europe PMC",
+          "url": "https://europepmc.org/article/PMC/PMC13812367",
+          "publishedAt": "2026-11-28",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:title",
+        "education:educati",
+        "education:student"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
     {
       "id": "epmc:MED:43102132",
       "title": "'Talking to the Moon': Adolescents' Experiences of Generative AI for Mental Health in a Non-Western Context.",
@@ -44,33 +72,6 @@
       "matchedSignals": [
         "LLM-primary:title",
         "clinical:mental health"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "epmc:PPR:PPR1375621",
-      "title": "AGI and Education 5.0: A Systematic Review of AGI-Driven Sustainable Education Across the Learning Lifespan",
-      "url": "https://doi.org/10.20944/preprints202611.2451.v1",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "recordPublishedAt": "2026-11-24",
-      "updatedAt": null,
-      "type": "preprint",
-      "source": "Europe PMC",
-      "theme": "education",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "epmc:PPR:PPR1375621",
-          "source": "Europe PMC",
-          "url": "https://doi.org/10.20944/preprints202611.2451.v1",
-          "publishedAt": "2026-11-24",
-          "type": "preprint"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:abstract>=2",
-        "education:educati"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -548,15 +549,15 @@
     "单源失败可更新足量候选，但标明覆盖不完整；全部失败或不足3条保留旧日报与日期。HTTP429停止即时重试并冷却24小时。",
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
-  "dailyCoverage": "partial",
-  "lastCompleteDailyAt": "2026-11-27T16:12:33Z",
+  "dailyCoverage": "complete",
+  "lastCompleteDailyAt": "2026-11-29T15:07:02Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-11-23T17:27:57Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
-    "recordsFetched": 300,
-    "deduplicatedRecords": 293,
-    "eligibleRecords": 27,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 493,
+    "eligibleRecords": 103,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -570,14 +571,14 @@
       },
       {
         "source": "arXiv",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 200,
+        "limitReached": true
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-08-30T15:05:39Z",
-    "windowEnd": "2026-11-28T15:05:39Z",
+    "windowStart": "2026-08-31T15:07:02Z",
+    "windowEnd": "2026-11-29T15:07:02Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -585,9 +586,9 @@
   },
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
-    "recordsFetched": 300,
-    "deduplicatedRecords": 293,
-    "eligibleRecords": 27,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 493,
+    "eligibleRecords": 103,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -601,14 +602,14 @@
       },
       {
         "source": "arXiv",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 200,
+        "limitReached": true
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-08-30T15:05:39Z",
-    "windowEnd": "2026-11-28T15:05:39Z",
+    "windowStart": "2026-08-31T15:07:02Z",
+    "windowEnd": "2026-11-29T15:07:02Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
