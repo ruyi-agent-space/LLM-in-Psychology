@@ -1,59 +1,32 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-11-30T18:27:17Z",
-  "dailyUpdatedAt": "2026-11-30T18:27:17Z",
+  "lastAttemptAt": "2026-12-02T01:18:32Z",
+  "dailyUpdatedAt": "2026-12-02T01:18:32Z",
   "weeklyUpdatedAt": "2026-11-30T18:27:17Z",
   "status": {
-    "state": "ok",
-    "message": "公开元数据刷新成功；精选综述独立维护。",
+    "state": "partial",
+    "message": "部分来源失败或处于冷却期；可用来源继续更新，样本覆盖不完整。",
     "sourceResults": [
       {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-11-30T18:27:17Z"
+        "lastAttemptAt": "2026-12-02T01:18:32Z"
       },
       {
         "source": "arXiv",
-        "state": "ok",
-        "count": 200,
-        "lastAttemptAt": "2026-11-30T18:27:17Z"
+        "state": "error",
+        "message": "HTTPError: HTTP Error 403: Forbidden",
+        "lastAttemptAt": "2026-12-02T01:18:32Z"
       }
     ]
   },
   "daily": [
     {
-      "id": "arxiv:2611.37352",
-      "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
-      "url": "https://arxiv.org/abs/2611.37352v1",
-      "publishedAt": "2026-11-27T12:24:25Z",
-      "recordPublishedAt": "2026-11-27T12:24:25Z",
-      "updatedAt": "2026-11-27T12:24:25Z",
-      "type": "preprint",
-      "source": "arXiv",
-      "theme": "measurement",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "arxiv:2611.37352",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2611.37352v1",
-          "publishedAt": "2026-11-27T12:24:25Z",
-          "type": "preprint"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:abstract>=2",
-        "measurement:personality"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "epmc:MED:43102132",
-      "title": "'Talking to the Moon': Adolescents' Experiences of Generative AI for Mental Health in a Non-Western Context.",
-      "url": "https://doi.org/10.1192/j.eurpsy.2026.12290",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "recordPublishedAt": "2026-11-27",
+      "id": "epmc:MED:43099980",
+      "title": "Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions.",
+      "url": "https://doi.org/10.1002/brb3.71965",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "recordPublishedAt": "2026-12-01",
       "updatedAt": null,
       "type": "paper",
       "source": "Europe PMC",
@@ -61,43 +34,72 @@ window.RADAR_DATA = {
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:MED:43102132",
+          "id": "epmc:MED:43099980",
           "source": "Europe PMC",
-          "url": "https://doi.org/10.1192/j.eurpsy.2026.12290",
-          "publishedAt": "2026-11-27",
+          "url": "https://doi.org/10.1002/brb3.71965",
+          "publishedAt": "2026-12-01",
           "type": "paper"
         }
       ],
       "matchedSignals": [
-        "LLM-primary:title",
-        "clinical:mental health"
+        "LLM-primary:abstract>=2",
+        "clinical:depressi"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "epmc:PPR:PPR1375621",
-      "title": "AGI and Education 5.0: A Systematic Review of AGI-Driven Sustainable Education Across the Learning Lifespan",
-      "url": "https://doi.org/10.20944/preprints202611.2451.v1",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "recordPublishedAt": "2026-11-24",
+      "id": "epmc:MED:43112191",
+      "title": "BioLLMAgent: A Hybrid Framework with Enhanced Structural Interpretability for Simulating Human Decision-Making in Computational Psychiatry.",
+      "url": "https://doi.org/10.1109/jbhi.2026.3758614",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "recordPublishedAt": "2026-11-30",
       "updatedAt": null,
-      "type": "preprint",
+      "type": "paper",
       "source": "Europe PMC",
-      "theme": "education",
+      "theme": "simulation",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:PPR:PPR1375621",
+          "id": "epmc:MED:43112191",
           "source": "Europe PMC",
-          "url": "https://doi.org/10.20944/preprints202611.2451.v1",
-          "publishedAt": "2026-11-24",
-          "type": "preprint"
+          "url": "https://doi.org/10.1109/jbhi.2026.3758614",
+          "publishedAt": "2026-11-30",
+          "type": "paper"
         }
       ],
       "matchedSignals": [
         "LLM-primary:abstract>=2",
-        "education:educati"
+        "simulation:cogniti",
+        "simulation:decision-making",
+        "simulation:social simulat"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
+    {
+      "id": "epmc:MED:43112574",
+      "title": "Five Large Language Models for Injury Prevention Guidance: Comparative Evaluation Study.",
+      "url": "https://doi.org/10.2196/102691",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "recordPublishedAt": "2026-11-30",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
+      "theme": "methods",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:MED:43112574",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.2196/102691",
+          "publishedAt": "2026-11-30",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:title",
+        "methods:reproducib"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -572,15 +574,15 @@ window.RADAR_DATA = {
     "单源失败可更新足量候选，但标明覆盖不完整；全部失败或不足3条保留旧日报与日期。HTTP429停止即时重试并冷却24小时。",
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
-  "dailyCoverage": "complete",
+  "dailyCoverage": "partial",
   "lastCompleteDailyAt": "2026-11-30T18:27:17Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-11-30T18:27:17Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
-    "recordsFetched": 500,
-    "deduplicatedRecords": 492,
-    "eligibleRecords": 101,
+    "recordsFetched": 300,
+    "deduplicatedRecords": 292,
+    "eligibleRecords": 32,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -594,14 +596,14 @@ window.RADAR_DATA = {
       },
       {
         "source": "arXiv",
-        "state": "ok",
-        "count": 200,
-        "limitReached": true
+        "state": "error",
+        "count": null,
+        "limitReached": false
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-01T18:27:17Z",
-    "windowEnd": "2026-11-30T18:27:17Z",
+    "windowStart": "2026-09-03T01:18:32Z",
+    "windowEnd": "2026-12-02T01:18:32Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -609,9 +611,9 @@ window.RADAR_DATA = {
   },
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
-    "recordsFetched": 500,
-    "deduplicatedRecords": 492,
-    "eligibleRecords": 101,
+    "recordsFetched": 300,
+    "deduplicatedRecords": 292,
+    "eligibleRecords": 32,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -625,14 +627,14 @@ window.RADAR_DATA = {
       },
       {
         "source": "arXiv",
-        "state": "ok",
-        "count": 200,
-        "limitReached": true
+        "state": "error",
+        "count": null,
+        "limitReached": false
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-01T18:27:17Z",
-    "windowEnd": "2026-11-30T18:27:17Z",
+    "windowStart": "2026-09-03T01:18:32Z",
+    "windowEnd": "2026-12-02T01:18:32Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
