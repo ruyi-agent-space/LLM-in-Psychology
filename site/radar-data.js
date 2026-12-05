@@ -1,6 +1,6 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-04T14:21:49Z",
-  "dailyUpdatedAt": "2026-12-04T14:21:49Z",
+  "lastAttemptAt": "2026-12-05T15:15:18Z",
+  "dailyUpdatedAt": "2026-12-05T15:15:18Z",
   "weeklyUpdatedAt": "2026-11-30T18:27:17Z",
   "status": {
     "state": "ok",
@@ -10,17 +10,74 @@ window.RADAR_DATA = {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-04T14:21:49Z"
+        "lastAttemptAt": "2026-12-05T15:15:18Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-04T14:21:49Z"
+        "lastAttemptAt": "2026-12-05T15:15:18Z"
       }
     ]
   },
   "daily": [
+    {
+      "id": "epmc:MED:43138623",
+      "title": "A Rapid AI-Assisted Workflow for Generating Course-Aligned Anki Decks in Biomedical Sciences Education: Tutorial. ",
+      "url": "https://doi.org/10.2196/109815",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "recordPublishedAt": "2026-12-04",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
+      "theme": "education",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:MED:43138623",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.2196/109815",
+          "publishedAt": "2026-12-04",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:abstract>=2",
+        "education:educati",
+        "education:student",
+        "education:tutor"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
+    {
+      "id": "epmc:MED:43135991",
+      "title": "Occupational Therapy Practitioners' Perspectives on General-Purpose Generative AI for Clinical Documentation: A Qualitative Study.",
+      "url": "https://doi.org/10.1177/15394492261511596",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "recordPublishedAt": "2026-12-04",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
+      "theme": "methods",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:MED:43135991",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.1177/15394492261511596",
+          "publishedAt": "2026-12-04",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:title",
+        "methods:qualitative",
+        "methods:thematic analys"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
     {
       "id": "arxiv:2612.04775",
       "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
@@ -45,60 +102,6 @@ window.RADAR_DATA = {
         "LLM-primary:abstract>=2",
         "clinical:psychiatr",
         "clinical:psychotherap"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "epmc:PMC:PMC13824374",
-      "title": "Making learning visible in the age of generative AI: reported assessment practices for cognitive engagement and self-regulated learning, and the development and external appraisal of a higher education assessment framework",
-      "url": "https://europepmc.org/article/PMC/PMC13824374",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "recordPublishedAt": "2026-12-03",
-      "updatedAt": null,
-      "type": "paper",
-      "source": "Europe PMC",
-      "theme": "simulation",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "epmc:PMC:PMC13824374",
-          "source": "Europe PMC",
-          "url": "https://europepmc.org/article/PMC/PMC13824374",
-          "publishedAt": "2026-12-03",
-          "type": "paper"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:title",
-        "simulation:cogniti"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "epmc:PMC:PMC13825132",
-      "title": "AI usage, large language model dependence, and critical thinking among university students: the mediating roles of metacognitive awareness and AI literacy",
-      "url": "https://europepmc.org/article/PMC/PMC13825132",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "recordPublishedAt": "2026-12-03",
-      "updatedAt": null,
-      "type": "paper",
-      "source": "Europe PMC",
-      "theme": "education",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "epmc:PMC:PMC13825132",
-          "source": "Europe PMC",
-          "url": "https://europepmc.org/article/PMC/PMC13825132",
-          "publishedAt": "2026-12-03",
-          "type": "paper"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:title",
-        "education:student"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -574,14 +577,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-04T14:21:49Z",
+  "lastCompleteDailyAt": "2026-12-05T15:15:18Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-11-30T18:27:17Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
     "deduplicatedRecords": 498,
-    "eligibleRecords": 87,
+    "eligibleRecords": 94,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -601,8 +604,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-05T14:21:49Z",
-    "windowEnd": "2026-12-04T14:21:49Z",
+    "windowStart": "2026-09-06T15:15:18Z",
+    "windowEnd": "2026-12-05T15:15:18Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -612,7 +615,7 @@ window.RADAR_DATA = {
   "dailySample": {
     "recordsFetched": 500,
     "deduplicatedRecords": 498,
-    "eligibleRecords": 87,
+    "eligibleRecords": 94,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -632,8 +635,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-05T14:21:49Z",
-    "windowEnd": "2026-12-04T14:21:49Z",
+    "windowStart": "2026-09-06T15:15:18Z",
+    "windowEnd": "2026-12-05T15:15:18Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
