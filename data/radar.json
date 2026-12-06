@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-12-05T15:15:18Z",
-  "dailyUpdatedAt": "2026-12-05T15:15:18Z",
+  "lastAttemptAt": "2026-12-06T15:17:07Z",
+  "dailyUpdatedAt": "2026-12-06T15:17:07Z",
   "weeklyUpdatedAt": "2026-11-30T18:27:17Z",
   "status": {
     "state": "ok",
@@ -10,20 +10,20 @@
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-05T15:15:18Z"
+        "lastAttemptAt": "2026-12-06T15:17:07Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-05T15:15:18Z"
+        "lastAttemptAt": "2026-12-06T15:17:07Z"
       }
     ]
   },
   "daily": [
     {
       "id": "epmc:MED:43138623",
-      "title": "A Rapid AI-Assisted Workflow for Generating Course-Aligned Anki Decks in Biomedical Sciences Education: Tutorial. ",
+      "title": "A Rapid AI-Assisted Workflow for Generating Course-Aligned Anki Decks in Biomedical Sciences Education: Tutorial.",
       "url": "https://doi.org/10.2196/109815",
       "publishedAt": "2026-12-04T00:00:00Z",
       "recordPublishedAt": "2026-12-04",
@@ -577,14 +577,14 @@
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-05T15:15:18Z",
+  "lastCompleteDailyAt": "2026-12-06T15:17:07Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-11-30T18:27:17Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
     "deduplicatedRecords": 498,
-    "eligibleRecords": 94,
+    "eligibleRecords": 95,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -604,8 +604,8 @@
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-06T15:15:18Z",
-    "windowEnd": "2026-12-05T15:15:18Z",
+    "windowStart": "2026-09-07T15:17:07Z",
+    "windowEnd": "2026-12-06T15:17:07Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -615,7 +615,7 @@
   "dailySample": {
     "recordsFetched": 500,
     "deduplicatedRecords": 498,
-    "eligibleRecords": 94,
+    "eligibleRecords": 95,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -635,8 +635,8 @@
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-06T15:15:18Z",
-    "windowEnd": "2026-12-05T15:15:18Z",
+    "windowStart": "2026-09-07T15:17:07Z",
+    "windowEnd": "2026-12-06T15:17:07Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
