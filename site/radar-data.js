@@ -1,104 +1,107 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-07T18:32:13Z",
-  "dailyUpdatedAt": "2026-12-07T18:32:13Z",
+  "lastAttemptAt": "2026-12-08T17:42:38Z",
+  "dailyUpdatedAt": "2026-12-08T17:42:38Z",
   "weeklyUpdatedAt": "2026-12-07T18:32:13Z",
   "status": {
-    "state": "partial",
-    "message": "部分来源失败或处于冷却期；可用来源继续更新，样本覆盖不完整。",
+    "state": "ok",
+    "message": "公开元数据刷新成功；精选综述独立维护。",
     "sourceResults": [
       {
         "source": "Europe PMC",
-        "state": "error",
-        "message": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-        "lastAttemptAt": "2026-12-07T18:32:13Z"
+        "state": "ok",
+        "count": 300,
+        "lastAttemptAt": "2026-12-08T17:42:38Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-07T18:32:13Z"
+        "lastAttemptAt": "2026-12-08T17:42:38Z"
       }
     ]
   },
   "daily": [
     {
-      "id": "arxiv:2612.04775",
-      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
-      "url": "https://arxiv.org/abs/2612.04775v1",
-      "publishedAt": "2026-12-03T00:52:02Z",
-      "recordPublishedAt": "2026-12-03T00:52:02Z",
-      "updatedAt": "2026-12-03T00:52:02Z",
+      "id": "arxiv:2612.10964",
+      "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
+      "url": "https://arxiv.org/abs/2612.10964v1",
+      "publishedAt": "2026-12-07T12:35:17Z",
+      "recordPublishedAt": "2026-12-07T12:35:17Z",
+      "updatedAt": "2026-12-07T12:35:17Z",
       "type": "preprint",
       "source": "arXiv",
       "theme": "clinical",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "arxiv:2612.04775",
+          "id": "arxiv:2612.10964",
           "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.04775v1",
-          "publishedAt": "2026-12-03T00:52:02Z",
+          "url": "https://arxiv.org/abs/2612.10964v1",
+          "publishedAt": "2026-12-07T12:35:17Z",
           "type": "preprint"
         }
       ],
       "matchedSignals": [
         "LLM-primary:abstract>=2",
-        "clinical:psychiatr",
-        "clinical:psychotherap"
+        "clinical:counseling",
+        "clinical:mental health",
+        "clinical:psychological counseling support"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "arxiv:2612.01076",
-      "title": "Do AI Systems Zone Out? Functional Homeostasis and Graceful Degradation in LLM Agents under Cognitive Load",
-      "url": "https://arxiv.org/abs/2612.01076v1",
-      "publishedAt": "2026-12-01T06:19:56Z",
-      "recordPublishedAt": "2026-12-01T06:19:56Z",
-      "updatedAt": "2026-12-01T06:19:56Z",
+      "id": "epmc:MED:43138623",
+      "title": "A Rapid AI-Assisted Workflow for Generating Course-Aligned Anki Decks in Biomedical Sciences Education: Tutorial.",
+      "url": "https://doi.org/10.2196/109815",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "recordPublishedAt": "2026-12-04",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
+      "theme": "education",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:MED:43138623",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.2196/109815",
+          "publishedAt": "2026-12-04",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:abstract>=2",
+        "education:educati",
+        "education:student",
+        "education:tutor"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
+    {
+      "id": "arxiv:2612.09686",
+      "title": "An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty",
+      "url": "https://arxiv.org/abs/2612.09686v1",
+      "publishedAt": "2026-12-06T12:37:53Z",
+      "recordPublishedAt": "2026-12-06T12:37:53Z",
+      "updatedAt": "2026-12-06T12:37:53Z",
       "type": "preprint",
       "source": "arXiv",
       "theme": "simulation",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "arxiv:2612.01076",
+          "id": "arxiv:2612.09686",
           "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.01076v1",
-          "publishedAt": "2026-12-01T06:19:56Z",
-          "type": "preprint"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:title",
-        "simulation:cogniti"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "arxiv:2611.37352",
-      "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
-      "url": "https://arxiv.org/abs/2611.37352v1",
-      "publishedAt": "2026-11-27T12:24:25Z",
-      "recordPublishedAt": "2026-11-27T12:24:25Z",
-      "updatedAt": "2026-11-27T12:24:25Z",
-      "type": "preprint",
-      "source": "arXiv",
-      "theme": "measurement",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "arxiv:2611.37352",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2611.37352v1",
-          "publishedAt": "2026-11-27T12:24:25Z",
+          "url": "https://arxiv.org/abs/2612.09686v1",
+          "publishedAt": "2026-12-06T12:37:53Z",
           "type": "preprint"
         }
       ],
       "matchedSignals": [
         "LLM-primary:abstract>=2",
-        "measurement:personality"
+        "simulation:decision-making"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -269,15 +272,15 @@ window.RADAR_DATA = {
     "单源失败可更新足量候选，但标明覆盖不完整；全部失败或不足3条保留旧日报与日期。HTTP429停止即时重试并冷却24小时。",
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
-  "dailyCoverage": "partial",
-  "lastCompleteDailyAt": "2026-12-06T15:17:07Z",
+  "dailyCoverage": "complete",
+  "lastCompleteDailyAt": "2026-12-08T17:42:38Z",
   "weeklyCoverage": "partial",
   "lastCompleteWeeklyAt": "2026-11-30T18:27:17Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
-    "recordsFetched": 200,
-    "deduplicatedRecords": 200,
-    "eligibleRecords": 73,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 498,
+    "eligibleRecords": 96,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -285,9 +288,9 @@ window.RADAR_DATA = {
     "sourceResults": [
       {
         "source": "Europe PMC",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 300,
+        "limitReached": true
       },
       {
         "source": "arXiv",
@@ -297,8 +300,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-08T18:32:13Z",
-    "windowEnd": "2026-12-07T18:32:13Z",
+    "windowStart": "2026-09-09T17:42:38Z",
+    "windowEnd": "2026-12-08T17:42:38Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -306,9 +309,9 @@ window.RADAR_DATA = {
   },
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
-    "recordsFetched": 200,
-    "deduplicatedRecords": 200,
-    "eligibleRecords": 73,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 498,
+    "eligibleRecords": 96,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -316,9 +319,9 @@ window.RADAR_DATA = {
     "sourceResults": [
       {
         "source": "Europe PMC",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 300,
+        "limitReached": true
       },
       {
         "source": "arXiv",
@@ -328,8 +331,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-08T18:32:13Z",
-    "windowEnd": "2026-12-07T18:32:13Z",
+    "windowStart": "2026-09-09T17:42:38Z",
+    "windowEnd": "2026-12-08T17:42:38Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
