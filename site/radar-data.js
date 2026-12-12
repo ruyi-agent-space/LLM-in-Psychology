@@ -1,6 +1,6 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-11T22:54:51Z",
-  "dailyUpdatedAt": "2026-12-11T22:54:51Z",
+  "lastAttemptAt": "2026-12-12T21:37:25Z",
+  "dailyUpdatedAt": "2026-12-12T21:37:25Z",
   "weeklyUpdatedAt": "2026-12-07T18:32:13Z",
   "status": {
     "state": "ok",
@@ -10,13 +10,13 @@ window.RADAR_DATA = {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-11T22:54:51Z"
+        "lastAttemptAt": "2026-12-12T21:37:25Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-11T22:54:51Z"
+        "lastAttemptAt": "2026-12-12T21:37:25Z"
       }
     ]
   },
@@ -52,55 +52,55 @@ window.RADAR_DATA = {
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "arxiv:2612.12637",
-      "title": "Mechanism-Aware Cognitive Recalibration for Cold-Start Cognitive Diagnosis",
-      "url": "https://arxiv.org/abs/2612.12637v1",
-      "publishedAt": "2026-12-08T07:33:40Z",
-      "recordPublishedAt": "2026-12-08T07:33:40Z",
-      "updatedAt": "2026-12-08T07:33:40Z",
-      "type": "preprint",
-      "source": "arXiv",
+      "id": "epmc:PMC:PMC13856186",
+      "title": "Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading",
+      "url": "https://europepmc.org/article/PMC/PMC13856186",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "recordPublishedAt": "2026-12-12",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
       "theme": "simulation",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "arxiv:2612.12637",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.12637v1",
-          "publishedAt": "2026-12-08T07:33:40Z",
-          "type": "preprint"
+          "id": "epmc:PMC:PMC13856186",
+          "source": "Europe PMC",
+          "url": "https://europepmc.org/article/PMC/PMC13856186",
+          "publishedAt": "2026-12-12",
+          "type": "paper"
         }
       ],
       "matchedSignals": [
-        "LLM-primary:abstract>=2",
+        "LLM-primary:title",
         "simulation:cogniti"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "epmc:PMC:PMC13849411",
-      "title": "LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training",
-      "url": "https://europepmc.org/article/PMC/PMC13849411",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "recordPublishedAt": "2026-12-10",
+      "id": "epmc:MED:43159721",
+      "title": "Evaluating Large Language Models for Qualitative Analysis in Medical and Health Research: Scoping Review.",
+      "url": "https://doi.org/10.2196/101753",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "recordPublishedAt": "2026-12-09",
       "updatedAt": null,
       "type": "paper",
       "source": "Europe PMC",
-      "theme": "clinical",
+      "theme": "methods",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:PMC:PMC13849411",
+          "id": "epmc:MED:43159721",
           "source": "Europe PMC",
-          "url": "https://europepmc.org/article/PMC/PMC13849411",
-          "publishedAt": "2026-12-10",
+          "url": "https://doi.org/10.2196/101753",
+          "publishedAt": "2026-12-09",
           "type": "paper"
         }
       ],
       "matchedSignals": [
         "LLM-primary:title",
-        "clinical:psychotherap"
+        "methods:qualitative"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -272,14 +272,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-11T22:54:51Z",
+  "lastCompleteDailyAt": "2026-12-12T21:37:25Z",
   "weeklyCoverage": "partial",
   "lastCompleteWeeklyAt": "2026-11-30T18:27:17Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
     "deduplicatedRecords": 500,
-    "eligibleRecords": 89,
+    "eligibleRecords": 90,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -299,8 +299,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-12T22:54:51Z",
-    "windowEnd": "2026-12-11T22:54:51Z",
+    "windowStart": "2026-09-13T21:37:25Z",
+    "windowEnd": "2026-12-12T21:37:25Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -310,7 +310,7 @@ window.RADAR_DATA = {
   "dailySample": {
     "recordsFetched": 500,
     "deduplicatedRecords": 500,
-    "eligibleRecords": 89,
+    "eligibleRecords": 90,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -330,8 +330,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-12T22:54:51Z",
-    "windowEnd": "2026-12-11T22:54:51Z",
+    "windowStart": "2026-09-13T21:37:25Z",
+    "windowEnd": "2026-12-12T21:37:25Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
