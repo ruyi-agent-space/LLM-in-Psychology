@@ -1,6 +1,6 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-12T21:37:25Z",
-  "dailyUpdatedAt": "2026-12-12T21:37:25Z",
+  "lastAttemptAt": "2026-12-13T20:56:41Z",
+  "dailyUpdatedAt": "2026-12-13T20:56:41Z",
   "weeklyUpdatedAt": "2026-12-07T18:32:13Z",
   "status": {
     "state": "ok",
@@ -10,13 +10,13 @@ window.RADAR_DATA = {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-12T21:37:25Z"
+        "lastAttemptAt": "2026-12-13T20:56:41Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-12T21:37:25Z"
+        "lastAttemptAt": "2026-12-13T20:56:41Z"
       }
     ]
   },
@@ -272,14 +272,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-12T21:37:25Z",
+  "lastCompleteDailyAt": "2026-12-13T20:56:41Z",
   "weeklyCoverage": "partial",
   "lastCompleteWeeklyAt": "2026-11-30T18:27:17Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
     "deduplicatedRecords": 500,
-    "eligibleRecords": 90,
+    "eligibleRecords": 89,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -299,8 +299,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-13T21:37:25Z",
-    "windowEnd": "2026-12-12T21:37:25Z",
+    "windowStart": "2026-09-14T20:56:41Z",
+    "windowEnd": "2026-12-13T20:56:41Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -310,7 +310,7 @@ window.RADAR_DATA = {
   "dailySample": {
     "recordsFetched": 500,
     "deduplicatedRecords": 500,
-    "eligibleRecords": 90,
+    "eligibleRecords": 89,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -330,8 +330,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-13T21:37:25Z",
-    "windowEnd": "2026-12-12T21:37:25Z",
+    "windowStart": "2026-09-14T20:56:41Z",
+    "windowEnd": "2026-12-13T20:56:41Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
