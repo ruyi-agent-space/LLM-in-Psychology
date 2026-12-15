@@ -1,7 +1,7 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-13T20:56:41Z",
-  "dailyUpdatedAt": "2026-12-13T20:56:41Z",
-  "weeklyUpdatedAt": "2026-12-07T18:32:13Z",
+  "lastAttemptAt": "2026-12-15T00:38:49Z",
+  "dailyUpdatedAt": "2026-12-15T00:38:49Z",
+  "weeklyUpdatedAt": "2026-12-15T00:38:49Z",
   "status": {
     "state": "ok",
     "message": "公开元数据刷新成功；精选综述独立维护。",
@@ -10,13 +10,13 @@ window.RADAR_DATA = {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-13T20:56:41Z"
+        "lastAttemptAt": "2026-12-15T00:38:49Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-13T20:56:41Z"
+        "lastAttemptAt": "2026-12-15T00:38:49Z"
       }
     ]
   },
@@ -111,59 +111,33 @@ window.RADAR_DATA = {
       "id": "simulation",
       "title": "认知与社会行为 · Cognition & social behavior",
       "question": "如何检验认知测量、社会行为研究与人类模拟的外部效度？",
-      "signal": "过去 7 天检索样本 6 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 6,
+      "signal": "过去 7 天检索样本 16 条；仅在五个预设方向中按数量排序。",
+      "count": 16,
       "sourceIds": [
-        "arxiv:2611.41836",
-        "arxiv:2612.00384",
-        "arxiv:2612.01076",
-        "arxiv:2612.01134",
-        "arxiv:2612.05848",
-        "arxiv:2612.06886"
+        "epmc:MED:43165612",
+        "epmc:MED:43165806",
+        "epmc:MED:43171535",
+        "epmc:MED:43172082",
+        "epmc:MED:43180420",
+        "epmc:PMC:PMC13856186",
+        "arxiv:2612.12637",
+        "arxiv:2612.13085",
+        "arxiv:2612.13889",
+        "arxiv:2612.14747",
+        "arxiv:2612.15388",
+        "arxiv:2612.16212",
+        "arxiv:2612.17326",
+        "epmc:PPR:PPR1388225",
+        "epmc:PPR:PPR1388455",
+        "epmc:PPR:PPR1389241"
       ],
       "papers": [
         {
-          "id": "arxiv:2611.41836",
-          "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
-          "url": "https://arxiv.org/abs/2611.41836v2",
-          "publishedAt": "2026-11-30T18:34:57Z",
-          "recordPublishedAt": "2026-11-30T18:34:57Z",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:cogniti"
-          ]
-        },
-        {
-          "id": "arxiv:2612.00384",
-          "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
-          "url": "https://arxiv.org/abs/2612.00384v1",
-          "publishedAt": "2026-11-30T21:18:05Z",
-          "recordPublishedAt": "2026-11-30T21:18:05Z",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:abstract>=2",
-            "simulation:cogniti"
-          ]
-        },
-        {
-          "id": "arxiv:2612.01076",
-          "title": "Do AI Systems Zone Out? Functional Homeostasis and Graceful Degradation in LLM Agents under Cognitive Load",
-          "url": "https://arxiv.org/abs/2612.01076v1",
-          "publishedAt": "2026-12-01T06:19:56Z",
-          "recordPublishedAt": "2026-12-01T06:19:56Z",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:cogniti"
-          ]
-        },
-        {
-          "id": "arxiv:2612.01134",
-          "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
-          "url": "https://arxiv.org/abs/2612.01134v1",
-          "publishedAt": "2026-12-01T07:00:01Z",
-          "recordPublishedAt": "2026-12-01T07:00:01Z",
+          "id": "epmc:MED:43165612",
+          "title": "Perceived Workload During Review of a Series of Written Nursing Notes and a Corresponding Clinical Trajectory Visual Display Among Critical Care Nurses: Exploratory Fixed-Order Within-Participant Pilot Study.",
+          "url": "https://doi.org/10.2196/102954",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:abstract>=2",
@@ -171,65 +145,298 @@ window.RADAR_DATA = {
           ]
         },
         {
-          "id": "arxiv:2612.05848",
-          "title": "Large Language Models for Computational Social Science",
-          "url": "https://arxiv.org/abs/2612.05848v1",
-          "publishedAt": "2026-12-03T14:52:54Z",
-          "recordPublishedAt": "2026-12-03T14:52:54Z",
+          "id": "epmc:MED:43165806",
+          "title": "Use of Large Language Models by Clinicians in the Department of Medicine at a Large Academic Medical Center: Cross-Sectional Survey.",
+          "url": "https://doi.org/10.2196/101838",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:title",
-            "simulation:human behavio"
+            "simulation:cogniti"
           ]
         },
         {
-          "id": "arxiv:2612.06886",
-          "title": "PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests",
-          "url": "https://arxiv.org/abs/2612.06886v1",
-          "publishedAt": "2026-12-04T05:14:48Z",
-          "recordPublishedAt": "2026-12-04T05:14:48Z",
+          "id": "epmc:MED:43171535",
+          "title": "Feasibility of Large Language Models for Suggesting Neurosurgical Approaches Under Structured Vignette Conditions: Multimodal, Multimodel Evaluation Study.",
+          "url": "https://doi.org/10.2196/104656",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "recordPublishedAt": "2026-12-11",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:MED:43172082",
+          "title": "Large Language Models in Radiation Oncology: A Workflow-Centered Narrative Review.",
+          "url": "https://doi.org/10.1016/j.semradonc.2026.151072",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "recordPublishedAt": "2026-12-11",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:MED:43180420",
+          "title": "Effects of non-ocular patient factors on large language model recommendations for retinal conditions.",
+          "url": "https://doi.org/10.1038/s41433-026-05080-1",
+          "publishedAt": "2026-12-12T00:00:00Z",
+          "recordPublishedAt": "2026-12-12",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:PMC:PMC13856186",
+          "title": "Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading",
+          "url": "https://europepmc.org/article/PMC/PMC13856186",
+          "publishedAt": "2026-12-12T00:00:00Z",
+          "recordPublishedAt": "2026-12-12",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.12637",
+          "title": "Mechanism-Aware Cognitive Recalibration for Cold-Start Cognitive Diagnosis",
+          "url": "https://arxiv.org/abs/2612.12637v1",
+          "publishedAt": "2026-12-08T07:33:40Z",
+          "recordPublishedAt": "2026-12-08T07:33:40Z",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:abstract>=2",
-            "simulation:social simulat"
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.13085",
+          "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+          "url": "https://arxiv.org/abs/2612.13085v1",
+          "publishedAt": "2026-12-08T12:37:51Z",
+          "recordPublishedAt": "2026-12-08T12:37:51Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.13889",
+          "title": "Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models",
+          "url": "https://arxiv.org/abs/2612.13889v1",
+          "publishedAt": "2026-12-08T19:17:20Z",
+          "recordPublishedAt": "2026-12-08T19:17:20Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.14747",
+          "title": "From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming",
+          "url": "https://arxiv.org/abs/2612.14747v1",
+          "publishedAt": "2026-12-09T10:36:33Z",
+          "recordPublishedAt": "2026-12-09T10:36:33Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.15388",
+          "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+          "url": "https://arxiv.org/abs/2612.15388v1",
+          "publishedAt": "2026-12-09T17:57:29Z",
+          "recordPublishedAt": "2026-12-09T17:57:29Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.16212",
+          "title": "IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets",
+          "url": "https://arxiv.org/abs/2612.16212v1",
+          "publishedAt": "2026-12-10T06:34:49Z",
+          "recordPublishedAt": "2026-12-10T06:34:49Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.17326",
+          "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+          "url": "https://arxiv.org/abs/2612.17326v1",
+          "publishedAt": "2026-12-10T18:58:48Z",
+          "recordPublishedAt": "2026-12-10T18:58:48Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1388225",
+          "title": "Generative AI Literacy, Cognitive Offloading, Epistemic Vigilance, and Situational Academic Ethics Among University Students in an Ethnic Autonomous Prefecture of China: A Cross-Sectional Survey",
+          "url": "https://doi.org/10.20944/preprints202612.0992.v1",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "recordPublishedAt": "2026-12-09",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1388455",
+          "title": "Simple use of small and medium sized local LLMs for Q-matrix generation",
+          "url": "https://doi.org/10.21203/rs.3.rs-11088556/v2",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "recordPublishedAt": "2026-12-09",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1389241",
+          "title": "Vibe Coding in the Age of Generative AI: Opportunities, Challenges, and Implications for Software Engineering and Computing Education",
+          "url": "https://doi.org/10.20944/preprints202612.1098.v1",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:decision-making"
           ]
         }
       ]
     },
     {
-      "id": "clinical",
-      "title": "临床与心理健康 · Clinical & mental health",
-      "question": "如何验证心理支持的安全性与真实临床效益？",
-      "signal": "过去 7 天检索样本 2 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 2,
+      "id": "methods",
+      "title": "质性方法与可复现性 · Qualitative methods & reproducibility",
+      "question": "如何审计质性编码、数据泄漏和复现流程？",
+      "signal": "过去 7 天检索样本 8 条；仅在五个预设方向中按数量排序。",
+      "count": 8,
       "sourceIds": [
-        "arxiv:2612.04775",
-        "arxiv:2612.04885"
+        "epmc:MED:43158108",
+        "epmc:MED:43159721",
+        "epmc:MED:43165731",
+        "epmc:MED:43165859",
+        "epmc:MED:43165865",
+        "arxiv:2612.16916",
+        "epmc:PPR:PPR1389286",
+        "epmc:PPR:PPR1389675"
       ],
       "papers": [
         {
-          "id": "arxiv:2612.04775",
-          "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
-          "url": "https://arxiv.org/abs/2612.04775v1",
-          "publishedAt": "2026-12-03T00:52:02Z",
-          "recordPublishedAt": "2026-12-03T00:52:02Z",
+          "id": "epmc:MED:43158108",
+          "title": "Clinical evaluation of Google NotebookLM for atlas-assisted pediatric bone age assessment.",
+          "url": "https://doi.org/10.1515/jpem-2026-0517",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:abstract>=2",
-            "clinical:psychiatr",
-            "clinical:psychotherap"
+            "methods:reproducib"
           ]
         },
         {
-          "id": "arxiv:2612.04885",
-          "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
-          "url": "https://arxiv.org/abs/2612.04885v1",
-          "publishedAt": "2026-12-03T03:06:22Z",
-          "recordPublishedAt": "2026-12-03T03:06:22Z",
+          "id": "epmc:MED:43159721",
+          "title": "Evaluating Large Language Models for Qualitative Analysis in Medical and Health Research: Scoping Review.",
+          "url": "https://doi.org/10.2196/101753",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "recordPublishedAt": "2026-12-09",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:title",
-            "clinical:counseling"
+            "methods:qualitative"
+          ]
+        },
+        {
+          "id": "epmc:MED:43165731",
+          "title": "Acceptance of Generative AI Tools in a Public Health Technology Assessment Agency: Exploratory Mixed Methods Pilot Study.",
+          "url": "https://doi.org/10.2196/99884",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "methods:qualitative"
+          ]
+        },
+        {
+          "id": "epmc:MED:43165859",
+          "title": "Eliciting Community Voice in Generative AI Conversational Agent Design for Parent-Child Interaction Therapy Among Low-Income Hispanic Caregivers: Focus Group Study.",
+          "url": "https://doi.org/10.2196/105131",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "methods:qualitative"
+          ]
+        },
+        {
+          "id": "epmc:MED:43165865",
+          "title": "Rating the Quality of Intraoperative Surgical Feedback With a Multi-Instance Large Language Model Framework: Development and Validation Study.",
+          "url": "https://doi.org/10.2196/94741",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "methods:qualitative"
+          ]
+        },
+        {
+          "id": "arxiv:2612.16916",
+          "title": "Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus",
+          "url": "https://arxiv.org/abs/2612.16916v1",
+          "publishedAt": "2026-12-10T15:20:41Z",
+          "recordPublishedAt": "2026-12-10T15:20:41Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "methods:qualitative"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1389286",
+          "title": "Prompt Engineering for Large Language Models in Medicine: A Methodological Framework for Design, Evaluation, and Reproducibility",
+          "url": "https://doi.org/10.20944/preprints202612.1058.v1",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "recordPublishedAt": "2026-12-09",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "methods:reproducib"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1389675",
+          "title": "Measuring concepts with AI: an inductive approach to LLM-assisted text analysis and an illustrative example",
+          "url": "https://doi.org/10.21203/rs.3.rs-12058414/v1",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "recordPublishedAt": "2026-12-10",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "methods:qualitative"
           ]
         }
       ]
@@ -238,25 +445,74 @@ window.RADAR_DATA = {
       "id": "education",
       "title": "教育与发展 · Education & development",
       "question": "学习与发展结果如何在真实环境中验证？",
-      "signal": "过去 7 天检索样本 0 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 0,
-      "sourceIds": [],
-      "papers": []
+      "signal": "过去 7 天检索样本 2 条；仅在五个预设方向中按数量排序。",
+      "count": 2,
+      "sourceIds": [
+        "epmc:MED:43179809",
+        "arxiv:2612.14193"
+      ],
+      "papers": [
+        {
+          "id": "epmc:MED:43179809",
+          "title": "ChatGPT-supported academic writing among English majors: Measured writing outcomes and reported self-regulatory and critical-engagement experiences.",
+          "url": "https://doi.org/10.1016/j.actpsy.2026.108315",
+          "publishedAt": "2026-12-12T00:00:00Z",
+          "recordPublishedAt": "2026-12-12",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "education:student"
+          ]
+        },
+        {
+          "id": "arxiv:2612.14193",
+          "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
+          "url": "https://arxiv.org/abs/2612.14193v1",
+          "publishedAt": "2026-12-09T02:22:30Z",
+          "recordPublishedAt": "2026-12-09T02:22:30Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "education:educati",
+            "education:pedagog",
+            "education:student",
+            "education:tutor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "临床与心理健康 · Clinical & mental health",
+      "question": "如何验证心理支持的安全性与真实临床效益？",
+      "signal": "过去 7 天检索样本 1 条；仅在五个预设方向中按数量排序。",
+      "count": 1,
+      "sourceIds": [
+        "epmc:MED:43160271"
+      ],
+      "papers": [
+        {
+          "id": "epmc:MED:43160271",
+          "title": "[Artificial Intelligence in Psychotherapy: Challenges and Opportunities of Large Language Models (LLMs) for Psychological Practice].",
+          "url": "https://doi.org/10.1055/a-2970-6914",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "recordPublishedAt": "2026-12-09",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "clinical:anxiety",
+            "clinical:depressi",
+            "clinical:mental health",
+            "clinical:psychotherap"
+          ]
+        }
+      ]
     },
     {
       "id": "measurement",
       "title": "心理测量 · Psychometrics",
       "question": "量表、人格与偏差测量是否具有构念效度？",
-      "signal": "过去 7 天检索样本 0 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 0,
-      "sourceIds": [],
-      "papers": []
-    },
-    {
-      "id": "methods",
-      "title": "质性方法与可复现性 · Qualitative methods & reproducibility",
-      "question": "如何审计质性编码、数据泄漏和复现流程？",
-      "signal": "过去 7 天检索样本 0 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
+      "signal": "过去 7 天检索样本 0 条；仅在五个预设方向中按数量排序。",
       "count": 0,
       "sourceIds": [],
       "papers": []
@@ -272,14 +528,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-13T20:56:41Z",
-  "weeklyCoverage": "partial",
-  "lastCompleteWeeklyAt": "2026-11-30T18:27:17Z",
+  "lastCompleteDailyAt": "2026-12-15T00:38:49Z",
+  "weeklyCoverage": "complete",
+  "lastCompleteWeeklyAt": "2026-12-15T00:38:49Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
     "deduplicatedRecords": 500,
-    "eligibleRecords": 89,
+    "eligibleRecords": 88,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -299,8 +555,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-14T20:56:41Z",
-    "windowEnd": "2026-12-13T20:56:41Z",
+    "windowStart": "2026-09-16T00:38:49Z",
+    "windowEnd": "2026-12-15T00:38:49Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -310,7 +566,7 @@ window.RADAR_DATA = {
   "dailySample": {
     "recordsFetched": 500,
     "deduplicatedRecords": 500,
-    "eligibleRecords": 89,
+    "eligibleRecords": 88,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -330,17 +586,17 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-14T20:56:41Z",
-    "windowEnd": "2026-12-13T20:56:41Z",
+    "windowStart": "2026-09-16T00:38:49Z",
+    "windowEnd": "2026-12-15T00:38:49Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
     }
   },
   "weeklySample": {
-    "recordsFetched": 200,
-    "deduplicatedRecords": 200,
-    "eligibleRecords": 73,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 500,
+    "eligibleRecords": 88,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -348,9 +604,9 @@ window.RADAR_DATA = {
     "sourceResults": [
       {
         "source": "Europe PMC",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 300,
+        "limitReached": true
       },
       {
         "source": "arXiv",
@@ -360,13 +616,13 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-11-30T18:32:13Z",
-    "windowEnd": "2026-12-07T18:32:13Z",
+    "windowStart": "2026-12-08T00:38:49Z",
+    "windowEnd": "2026-12-15T00:38:49Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
     },
-    "weeklyRecords": 8
+    "weeklyRecords": 27
   },
   "weeklyPolicyVersion": "1.1.0"
 };
