@@ -1,105 +1,104 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-17T12:26:26Z",
-  "dailyUpdatedAt": "2026-12-17T12:26:26Z",
+  "lastAttemptAt": "2026-12-18T12:00:41Z",
+  "dailyUpdatedAt": "2026-12-18T12:00:41Z",
   "weeklyUpdatedAt": "2026-12-15T00:38:49Z",
   "status": {
-    "state": "partial",
-    "message": "部分来源失败或处于冷却期；可用来源继续更新，样本覆盖不完整。",
+    "state": "ok",
+    "message": "公开元数据刷新成功；精选综述独立维护。",
     "sourceResults": [
       {
         "source": "Europe PMC",
-        "state": "error",
-        "message": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-        "lastAttemptAt": "2026-12-17T12:26:26Z"
+        "state": "ok",
+        "count": 300,
+        "lastAttemptAt": "2026-12-18T12:00:41Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-17T12:26:26Z"
+        "lastAttemptAt": "2026-12-18T12:00:41Z"
       }
     ]
   },
   "daily": [
     {
-      "id": "arxiv:2612.22620",
-      "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
-      "url": "https://arxiv.org/abs/2612.22620v1",
-      "publishedAt": "2026-12-14T16:25:15Z",
-      "recordPublishedAt": "2026-12-14T16:25:15Z",
-      "updatedAt": "2026-12-14T16:25:15Z",
-      "type": "preprint",
-      "source": "arXiv",
-      "theme": "education",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "arxiv:2612.22620",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.22620v1",
-          "publishedAt": "2026-12-14T16:25:15Z",
-          "type": "preprint"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:abstract>=2",
-        "education:educati",
-        "education:learning outcome",
-        "education:student"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "arxiv:2612.25052",
-      "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
-      "url": "https://arxiv.org/abs/2612.25052v1",
-      "publishedAt": "2026-12-15T18:29:18Z",
-      "recordPublishedAt": "2026-12-15T18:29:18Z",
-      "updatedAt": "2026-12-15T18:29:18Z",
+      "id": "arxiv:2612.28948",
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "url": "https://arxiv.org/abs/2612.28948v1",
+      "publishedAt": "2026-12-17T15:38:24Z",
+      "recordPublishedAt": "2026-12-17T15:38:24Z",
+      "updatedAt": "2026-12-17T15:38:24Z",
       "type": "preprint",
       "source": "arXiv",
       "theme": "clinical",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "arxiv:2612.25052",
+          "id": "arxiv:2612.28948",
           "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.25052v1",
-          "publishedAt": "2026-12-15T18:29:18Z",
+          "url": "https://arxiv.org/abs/2612.28948v1",
+          "publishedAt": "2026-12-17T15:38:24Z",
           "type": "preprint"
         }
       ],
       "matchedSignals": [
         "LLM-primary:title",
-        "clinical:anxiety"
+        "clinical:counseling"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "arxiv:2612.27075",
-      "title": "Are we aligned yet?",
-      "url": "https://arxiv.org/abs/2612.27075v1",
-      "publishedAt": "2026-12-16T18:00:29Z",
-      "recordPublishedAt": "2026-12-16T18:00:29Z",
-      "updatedAt": "2026-12-16T18:00:29Z",
-      "type": "preprint",
-      "source": "arXiv",
+      "id": "epmc:PMC:PMC13877341",
+      "title": "Navigating the double-edged sword of generative AI: techno-efficacy, techno-stress, and cognitive crafting in university teachers’ professional development",
+      "url": "https://europepmc.org/article/PMC/PMC13877341",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "recordPublishedAt": "2026-12-18",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
       "theme": "simulation",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "arxiv:2612.27075",
+          "id": "epmc:PMC:PMC13877341",
+          "source": "Europe PMC",
+          "url": "https://europepmc.org/article/PMC/PMC13877341",
+          "publishedAt": "2026-12-18",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:title",
+        "simulation:cogniti"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
+    {
+      "id": "arxiv:2612.29211",
+      "title": "Distribution-Based Synthetic Responses Support Psychometric Item Pretesting",
+      "url": "https://arxiv.org/abs/2612.29211v1",
+      "publishedAt": "2026-12-17T17:28:59Z",
+      "recordPublishedAt": "2026-12-17T17:28:59Z",
+      "updatedAt": "2026-12-17T17:28:59Z",
+      "type": "preprint",
+      "source": "arXiv",
+      "theme": "measurement",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "arxiv:2612.29211",
           "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.27075v1",
-          "publishedAt": "2026-12-16T18:00:29Z",
+          "url": "https://arxiv.org/abs/2612.29211v1",
+          "publishedAt": "2026-12-17T17:28:59Z",
           "type": "preprint"
         }
       ],
       "matchedSignals": [
         "LLM-primary:abstract>=2",
-        "simulation:cogniti"
+        "measurement:personality",
+        "measurement:psychometr"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -526,15 +525,15 @@ window.RADAR_DATA = {
     "单源失败可更新足量候选，但标明覆盖不完整；全部失败或不足3条保留旧日报与日期。HTTP429停止即时重试并冷却24小时。",
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
-  "dailyCoverage": "partial",
-  "lastCompleteDailyAt": "2026-12-16T16:43:45Z",
+  "dailyCoverage": "complete",
+  "lastCompleteDailyAt": "2026-12-18T12:00:41Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-12-15T00:38:49Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
-    "recordsFetched": 200,
-    "deduplicatedRecords": 200,
-    "eligibleRecords": 62,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 499,
+    "eligibleRecords": 88,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -542,9 +541,9 @@ window.RADAR_DATA = {
     "sourceResults": [
       {
         "source": "Europe PMC",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 300,
+        "limitReached": true
       },
       {
         "source": "arXiv",
@@ -554,8 +553,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-18T12:26:26Z",
-    "windowEnd": "2026-12-17T12:26:26Z",
+    "windowStart": "2026-09-19T12:00:41Z",
+    "windowEnd": "2026-12-18T12:00:41Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -563,9 +562,9 @@ window.RADAR_DATA = {
   },
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
-    "recordsFetched": 200,
-    "deduplicatedRecords": 200,
-    "eligibleRecords": 62,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 499,
+    "eligibleRecords": 88,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -573,9 +572,9 @@ window.RADAR_DATA = {
     "sourceResults": [
       {
         "source": "Europe PMC",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 300,
+        "limitReached": true
       },
       {
         "source": "arXiv",
@@ -585,8 +584,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-18T12:26:26Z",
-    "windowEnd": "2026-12-17T12:26:26Z",
+    "windowStart": "2026-09-19T12:00:41Z",
+    "windowEnd": "2026-12-18T12:00:41Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
