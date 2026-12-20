@@ -1,6 +1,6 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-19T11:31:31Z",
-  "dailyUpdatedAt": "2026-12-19T11:31:31Z",
+  "lastAttemptAt": "2026-12-20T11:40:35Z",
+  "dailyUpdatedAt": "2026-12-20T11:40:35Z",
   "weeklyUpdatedAt": "2026-12-15T00:38:49Z",
   "status": {
     "state": "ok",
@@ -9,14 +9,14 @@ window.RADAR_DATA = {
       {
         "source": "Europe PMC",
         "state": "ok",
-        "count": 300,
-        "lastAttemptAt": "2026-12-19T11:31:31Z"
+        "count": 298,
+        "lastAttemptAt": "2026-12-20T11:40:35Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-19T11:31:31Z"
+        "lastAttemptAt": "2026-12-20T11:40:35Z"
       }
     ]
   },
@@ -49,56 +49,58 @@ window.RADAR_DATA = {
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "epmc:PMC:PMC13877341",
-      "title": "Navigating the double-edged sword of generative AI: techno-efficacy, techno-stress, and cognitive crafting in university teachers’ professional development",
-      "url": "https://europepmc.org/article/PMC/PMC13877341",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "recordPublishedAt": "2026-12-18",
+      "id": "epmc:MED:43211418",
+      "title": "Effects of generative AI modalities on nursing students' learning outcomes: A systematic review and meta-analysis of randomized controlled trials.",
+      "url": "https://doi.org/10.1016/j.nedt.2026.107562",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "recordPublishedAt": "2026-12-16",
       "updatedAt": null,
       "type": "paper",
       "source": "Europe PMC",
-      "theme": "simulation",
+      "theme": "education",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:PMC:PMC13877341",
+          "id": "epmc:MED:43211418",
           "source": "Europe PMC",
-          "url": "https://europepmc.org/article/PMC/PMC13877341",
-          "publishedAt": "2026-12-18",
+          "url": "https://doi.org/10.1016/j.nedt.2026.107562",
+          "publishedAt": "2026-12-16",
           "type": "paper"
         }
       ],
       "matchedSignals": [
         "LLM-primary:title",
-        "simulation:cogniti"
+        "education:educati",
+        "education:learning outcome",
+        "education:pedagog",
+        "education:student"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "arxiv:2612.29211",
-      "title": "Distribution-Based Synthetic Responses Support Psychometric Item Pretesting",
-      "url": "https://arxiv.org/abs/2612.29211v1",
-      "publishedAt": "2026-12-17T17:28:59Z",
-      "recordPublishedAt": "2026-12-17T17:28:59Z",
-      "updatedAt": "2026-12-17T17:28:59Z",
+      "id": "epmc:PPR:PPR1398163",
+      "title": "A Hypothetical Three-Stage Model of Sensory Augmentation Learning: Qualitative Evidence from a Six-Week feelSpace Belt Training",
+      "url": "https://doi.org/10.12688/f1000research.194397.1",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "recordPublishedAt": "2026-12-19",
+      "updatedAt": null,
       "type": "preprint",
-      "source": "arXiv",
-      "theme": "measurement",
+      "source": "Europe PMC",
+      "theme": "methods",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "arxiv:2612.29211",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.29211v1",
-          "publishedAt": "2026-12-17T17:28:59Z",
+          "id": "epmc:PPR:PPR1398163",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.12688/f1000research.194397.1",
+          "publishedAt": "2026-12-19",
           "type": "preprint"
         }
       ],
       "matchedSignals": [
         "LLM-primary:abstract>=2",
-        "measurement:personality",
-        "measurement:psychometr"
+        "methods:qualitative"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -526,14 +528,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-19T11:31:31Z",
+  "lastCompleteDailyAt": "2026-12-20T11:40:35Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-12-15T00:38:49Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
-    "recordsFetched": 500,
-    "deduplicatedRecords": 498,
-    "eligibleRecords": 91,
+    "recordsFetched": 498,
+    "deduplicatedRecords": 496,
+    "eligibleRecords": 92,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -542,8 +544,8 @@ window.RADAR_DATA = {
       {
         "source": "Europe PMC",
         "state": "ok",
-        "count": 300,
-        "limitReached": true
+        "count": 298,
+        "limitReached": false
       },
       {
         "source": "arXiv",
@@ -553,8 +555,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-20T11:31:31Z",
-    "windowEnd": "2026-12-19T11:31:31Z",
+    "windowStart": "2026-09-21T11:40:35Z",
+    "windowEnd": "2026-12-20T11:40:35Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -562,9 +564,9 @@ window.RADAR_DATA = {
   },
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
-    "recordsFetched": 500,
-    "deduplicatedRecords": 498,
-    "eligibleRecords": 91,
+    "recordsFetched": 498,
+    "deduplicatedRecords": 496,
+    "eligibleRecords": 92,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -573,8 +575,8 @@ window.RADAR_DATA = {
       {
         "source": "Europe PMC",
         "state": "ok",
-        "count": 300,
-        "limitReached": true
+        "count": 298,
+        "limitReached": false
       },
       {
         "source": "arXiv",
@@ -584,8 +586,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-20T11:31:31Z",
-    "windowEnd": "2026-12-19T11:31:31Z",
+    "windowStart": "2026-09-21T11:40:35Z",
+    "windowEnd": "2026-12-20T11:40:35Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
