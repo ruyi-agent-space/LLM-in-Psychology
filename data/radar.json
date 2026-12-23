@@ -1,47 +1,44 @@
 {
-  "lastAttemptAt": "2026-12-22T13:31:55Z",
-  "dailyUpdatedAt": "2026-12-22T13:31:55Z",
+  "lastAttemptAt": "2026-12-23T13:09:19Z",
+  "dailyUpdatedAt": "2026-12-23T13:09:19Z",
   "weeklyUpdatedAt": "2026-12-21T14:19:14Z",
   "status": {
-    "state": "partial",
-    "message": "部分来源失败或处于冷却期；可用来源继续更新，样本覆盖不完整。",
+    "state": "ok",
+    "message": "公开元数据刷新成功；精选综述独立维护。",
     "sourceResults": [
       {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-22T13:31:55Z"
+        "lastAttemptAt": "2026-12-23T13:09:19Z"
       },
       {
         "source": "arXiv",
-        "state": "deferred",
-        "httpStatus": 429,
-        "message": "来源冷却期，未发起请求；覆盖不完整。",
-        "lastAttemptAt": "2026-12-21T14:19:14Z",
-        "checkedAt": "2026-12-22T13:31:55Z",
-        "retryAfterAt": "2026-12-22T14:19:14Z"
+        "state": "ok",
+        "count": 200,
+        "lastAttemptAt": "2026-12-23T13:09:19Z"
       }
     ]
   },
   "daily": [
     {
-      "id": "epmc:MED:43211418",
-      "title": "Effects of generative AI modalities on nursing students' learning outcomes: A systematic review and meta-analysis of randomized controlled trials.",
-      "url": "https://doi.org/10.1016/j.nedt.2026.107562",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "recordPublishedAt": "2026-12-16",
+      "id": "epmc:PPR:PPR1400179",
+      "title": "An Explainable Cognitive Adaptive Tutoring Platform (CATP) Integrating a Cognitive Learner Digital Twin, Large Language Models, and Multimodal Educational Interaction",
+      "url": "https://doi.org/10.20944/preprints202612.2315.v1",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "recordPublishedAt": "2026-12-22",
       "updatedAt": null,
-      "type": "paper",
+      "type": "preprint",
       "source": "Europe PMC",
       "theme": "education",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:MED:43211418",
+          "id": "epmc:PPR:PPR1400179",
           "source": "Europe PMC",
-          "url": "https://doi.org/10.1016/j.nedt.2026.107562",
-          "publishedAt": "2026-12-16",
-          "type": "paper"
+          "url": "https://doi.org/10.20944/preprints202612.2315.v1",
+          "publishedAt": "2026-12-22",
+          "type": "preprint"
         }
       ],
       "matchedSignals": [
@@ -49,61 +46,62 @@
         "education:educati",
         "education:learning outcome",
         "education:pedagog",
-        "education:student"
+        "education:student",
+        "education:tutor"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "epmc:PPR:PPR1398163",
-      "title": "A Hypothetical Three-Stage Model of Sensory Augmentation Learning: Qualitative Evidence from a Six-Week feelSpace Belt Training",
-      "url": "https://doi.org/10.12688/f1000research.194397.1",
-      "publishedAt": "2026-12-19T00:00:00Z",
-      "recordPublishedAt": "2026-12-19",
-      "updatedAt": null,
-      "type": "preprint",
-      "source": "Europe PMC",
-      "theme": "methods",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "epmc:PPR:PPR1398163",
-          "source": "Europe PMC",
-          "url": "https://doi.org/10.12688/f1000research.194397.1",
-          "publishedAt": "2026-12-19",
-          "type": "preprint"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:abstract>=2",
-        "methods:qualitative"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "epmc:PMC:PMC13877341",
-      "title": "Navigating the double-edged sword of generative AI: techno-efficacy, techno-stress, and cognitive crafting in university teachers’ professional development",
-      "url": "https://europepmc.org/article/PMC/PMC13877341",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "recordPublishedAt": "2026-12-18",
+      "id": "epmc:MED:43227854",
+      "title": "Exploring the experiences of using ChatGPT for mental health support among informal caregivers of older adults with Parkinson's disease. ",
+      "url": "https://doi.org/10.1016/j.gerinurse.2026.104532",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "recordPublishedAt": "2026-12-22",
       "updatedAt": null,
       "type": "paper",
       "source": "Europe PMC",
-      "theme": "simulation",
+      "theme": "clinical",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:PMC:PMC13877341",
+          "id": "epmc:MED:43227854",
           "source": "Europe PMC",
-          "url": "https://europepmc.org/article/PMC/PMC13877341",
-          "publishedAt": "2026-12-18",
+          "url": "https://doi.org/10.1016/j.gerinurse.2026.104532",
+          "publishedAt": "2026-12-22",
           "type": "paper"
         }
       ],
       "matchedSignals": [
         "LLM-primary:title",
-        "simulation:cogniti"
+        "clinical:mental health"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
+    {
+      "id": "epmc:PPR:PPR1400547",
+      "title": "Generative AI can support shared decision-making: a randomized-controlled study of a multi-agent architecture for informed screening decisions",
+      "url": "https://doi.org/10.21203/rs.3.rs-11882842/v1",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "recordPublishedAt": "2026-12-22",
+      "updatedAt": null,
+      "type": "preprint",
+      "source": "Europe PMC",
+      "theme": "simulation",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:PPR:PPR1400547",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.21203/rs.3.rs-11882842/v1",
+          "publishedAt": "2026-12-22",
+          "type": "preprint"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:title",
+        "simulation:decision-making"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -456,15 +454,15 @@
     "单源失败可更新足量候选，但标明覆盖不完整；全部失败或不足3条保留旧日报与日期。HTTP429停止即时重试并冷却24小时。",
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
-  "dailyCoverage": "partial",
-  "lastCompleteDailyAt": "2026-12-20T11:40:35Z",
+  "dailyCoverage": "complete",
+  "lastCompleteDailyAt": "2026-12-23T13:09:19Z",
   "weeklyCoverage": "partial",
   "lastCompleteWeeklyAt": "2026-12-15T00:38:49Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
-    "recordsFetched": 300,
-    "deduplicatedRecords": 298,
-    "eligibleRecords": 25,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 495,
+    "eligibleRecords": 101,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -478,14 +476,14 @@
       },
       {
         "source": "arXiv",
-        "state": "deferred",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 200,
+        "limitReached": true
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-23T13:31:55Z",
-    "windowEnd": "2026-12-22T13:31:55Z",
+    "windowStart": "2026-09-24T13:09:19Z",
+    "windowEnd": "2026-12-23T13:09:19Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -493,9 +491,9 @@
   },
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
-    "recordsFetched": 300,
-    "deduplicatedRecords": 298,
-    "eligibleRecords": 25,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 495,
+    "eligibleRecords": 101,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -509,14 +507,14 @@
       },
       {
         "source": "arXiv",
-        "state": "deferred",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 200,
+        "limitReached": true
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-23T13:31:55Z",
-    "windowEnd": "2026-12-22T13:31:55Z",
+    "windowStart": "2026-09-24T13:09:19Z",
+    "windowEnd": "2026-12-23T13:09:19Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
