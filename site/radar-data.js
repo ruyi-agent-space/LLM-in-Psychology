@@ -1,6 +1,6 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-24T13:17:13Z",
-  "dailyUpdatedAt": "2026-12-24T13:17:13Z",
+  "lastAttemptAt": "2026-12-25T13:06:21Z",
+  "dailyUpdatedAt": "2026-12-25T13:06:21Z",
   "weeklyUpdatedAt": "2026-12-21T14:19:14Z",
   "status": {
     "state": "ok",
@@ -10,13 +10,13 @@ window.RADAR_DATA = {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-24T13:17:13Z"
+        "lastAttemptAt": "2026-12-25T13:06:21Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-24T13:17:13Z"
+        "lastAttemptAt": "2026-12-25T13:06:21Z"
       }
     ]
   },
@@ -82,23 +82,23 @@ window.RADAR_DATA = {
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "epmc:PMC:PMC13895964",
-      "title": "How cognitive–motivational profiles relate to self-regulated language learning with LLM chatbots: an epistemic network analysis",
-      "url": "https://europepmc.org/article/PMC/PMC13895964",
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "recordPublishedAt": "2026-12-24",
-      "updatedAt": null,
-      "type": "paper",
-      "source": "Europe PMC",
+      "id": "arxiv:2612.40670",
+      "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
+      "url": "https://arxiv.org/abs/2612.40670v1",
+      "publishedAt": "2026-12-24T09:36:21Z",
+      "recordPublishedAt": "2026-12-24T09:36:21Z",
+      "updatedAt": "2026-12-24T09:36:21Z",
+      "type": "preprint",
+      "source": "arXiv",
       "theme": "simulation",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:PMC:PMC13895964",
-          "source": "Europe PMC",
-          "url": "https://europepmc.org/article/PMC/PMC13895964",
-          "publishedAt": "2026-12-24",
-          "type": "paper"
+          "id": "arxiv:2612.40670",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.40670v1",
+          "publishedAt": "2026-12-24T09:36:21Z",
+          "type": "preprint"
         }
       ],
       "matchedSignals": [
@@ -457,14 +457,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-24T13:17:13Z",
+  "lastCompleteDailyAt": "2026-12-25T13:06:21Z",
   "weeklyCoverage": "partial",
   "lastCompleteWeeklyAt": "2026-12-15T00:38:49Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
     "deduplicatedRecords": 494,
-    "eligibleRecords": 102,
+    "eligibleRecords": 104,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -484,8 +484,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-25T13:17:13Z",
-    "windowEnd": "2026-12-24T13:17:13Z",
+    "windowStart": "2026-09-26T13:06:21Z",
+    "windowEnd": "2026-12-25T13:06:21Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -495,7 +495,7 @@ window.RADAR_DATA = {
   "dailySample": {
     "recordsFetched": 500,
     "deduplicatedRecords": 494,
-    "eligibleRecords": 102,
+    "eligibleRecords": 104,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -515,8 +515,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-25T13:17:13Z",
-    "windowEnd": "2026-12-24T13:17:13Z",
+    "windowStart": "2026-09-26T13:06:21Z",
+    "windowEnd": "2026-12-25T13:06:21Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
