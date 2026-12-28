@@ -1,7 +1,7 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-27T12:42:28Z",
-  "dailyUpdatedAt": "2026-12-27T12:42:28Z",
-  "weeklyUpdatedAt": "2026-12-21T14:19:14Z",
+  "lastAttemptAt": "2026-12-28T15:39:28Z",
+  "dailyUpdatedAt": "2026-12-28T15:39:28Z",
+  "weeklyUpdatedAt": "2026-12-28T15:39:28Z",
   "status": {
     "state": "ok",
     "message": "公开元数据刷新成功；精选综述独立维护。",
@@ -10,13 +10,13 @@ window.RADAR_DATA = {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-27T12:42:28Z"
+        "lastAttemptAt": "2026-12-28T15:39:28Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-27T12:42:28Z"
+        "lastAttemptAt": "2026-12-28T15:39:28Z"
       }
     ]
   },
@@ -121,112 +121,38 @@ window.RADAR_DATA = {
       "id": "simulation",
       "title": "认知与社会行为 · Cognition & social behavior",
       "question": "如何检验认知测量、社会行为研究与人类模拟的外部效度？",
-      "signal": "过去 7 天检索样本 11 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 11,
+      "signal": "过去 7 天检索样本 21 条；仅在五个预设方向中按数量排序。",
+      "count": 21,
       "sourceIds": [
-        "epmc:MED:43080919",
-        "epmc:MED:43148028",
-        "epmc:MED:43204772",
-        "epmc:MED:43204779",
-        "epmc:PMC:PMC13869519",
-        "epmc:PMC:PMC13877341",
-        "epmc:PPR:PPR1395252",
-        "epmc:PPR:PPR1396275",
-        "epmc:PPR:PPR1396476",
-        "epmc:PPR:PPR1396573",
-        "epmc:PPR:PPR1397535"
+        "epmc:MED:43227165",
+        "epmc:MED:43228893",
+        "epmc:MED:43231506",
+        "epmc:MED:43233526",
+        "epmc:MED:43239775",
+        "epmc:MED:43240128",
+        "epmc:MED:43241590",
+        "arxiv:2612.35294",
+        "arxiv:2612.35815",
+        "arxiv:2612.37295",
+        "arxiv:2612.38295",
+        "arxiv:2612.38319",
+        "arxiv:2612.38771",
+        "arxiv:2612.40457",
+        "arxiv:2612.40670",
+        "arxiv:2612.40806",
+        "epmc:PPR:PPR1400547",
+        "epmc:PPR:PPR1400951",
+        "epmc:PPR:PPR1401094",
+        "epmc:PPR:PPR1401559",
+        "epmc:PPR:PPR1403098"
       ],
       "papers": [
         {
-          "id": "epmc:MED:43080919",
-          "title": "An evaluation of Gemini, ChatGPT, and DeepSeek large language model responses to ophthalmology case-based questions.",
-          "url": "https://doi.org/10.18240/ijo.2026.12.02",
-          "publishedAt": "2026-12-18T00:00:00Z",
-          "recordPublishedAt": "2026-12-18",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:decision-making"
-          ]
-        },
-        {
-          "id": "epmc:MED:43148028",
-          "title": "Beyond the Chatbot: Artificial Intelligence in Paramedic Education.",
-          "url": "https://doi.org/10.1080/10903127.2026.2765890",
-          "publishedAt": "2026-12-16T00:00:00Z",
-          "recordPublishedAt": "2026-12-16",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:abstract>=2",
-            "simulation:decision-making"
-          ]
-        },
-        {
-          "id": "epmc:MED:43204772",
-          "title": "Profiles of Generative AI Use and Perceptions Among Health Professional Students During Clinical Placements: Secondary Analysis of a Cross-Sectional Online Survey.",
-          "url": "https://doi.org/10.2196/103267",
-          "publishedAt": "2026-12-17T00:00:00Z",
-          "recordPublishedAt": "2026-12-17",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:cogniti"
-          ]
-        },
-        {
-          "id": "epmc:MED:43204779",
-          "title": "Evaluation of Large Language Model Performance in China's Stomatology Attending Physician Qualification Examination: Cross-Sectional Comparative Study.",
-          "url": "https://doi.org/10.2196/106193",
-          "publishedAt": "2026-12-17T00:00:00Z",
-          "recordPublishedAt": "2026-12-17",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:decision-making"
-          ]
-        },
-        {
-          "id": "epmc:PMC:PMC13869519",
-          "title": "When large language models are perceived as having free will: How human–AI bias shapes moral judgment",
-          "url": "https://europepmc.org/article/PMC/PMC13869519",
-          "publishedAt": "2026-12-16T00:00:00Z",
-          "recordPublishedAt": "2026-12-16",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:moral judgment"
-          ]
-        },
-        {
-          "id": "epmc:PMC:PMC13877341",
-          "title": "Navigating the double-edged sword of generative AI: techno-efficacy, techno-stress, and cognitive crafting in university teachers’ professional development",
-          "url": "https://europepmc.org/article/PMC/PMC13877341",
-          "publishedAt": "2026-12-18T00:00:00Z",
-          "recordPublishedAt": "2026-12-18",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:cogniti"
-          ]
-        },
-        {
-          "id": "epmc:PPR:PPR1395252",
-          "title": "Non-technical skills practice in urology through simulation and large language models: evidence from trainee interactions and clinical events",
-          "url": "https://doi.org/10.21203/rs.3.rs-11614348/v1",
-          "publishedAt": "2026-12-16T00:00:00Z",
-          "recordPublishedAt": "2026-12-16",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "simulation:cogniti"
-          ]
-        },
-        {
-          "id": "epmc:PPR:PPR1396275",
-          "title": "Designing the Self-Driving Hospital: A Hospital Operating System (HOS) Architecture for the Agentic AI Era",
-          "url": "https://doi.org/10.20944/preprints202612.1914.v1",
-          "publishedAt": "2026-12-17T00:00:00Z",
-          "recordPublishedAt": "2026-12-17",
+          "id": "epmc:MED:43227165",
+          "title": "Exploring Human and AI Emotional Support Through Reframing of Negative Situations.",
+          "url": "https://doi.org/10.1177/09567976261511008",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:abstract>=2",
@@ -234,11 +160,11 @@ window.RADAR_DATA = {
           ]
         },
         {
-          "id": "epmc:PPR:PPR1396476",
-          "title": "COHERENT: Cognition-Inspired Strategies and Staged Reasoning for Reliable LLM-Driven VHDL Generation",
-          "url": "https://doi.org/10.20944/preprints202612.1716.v1",
-          "publishedAt": "2026-12-16T00:00:00Z",
-          "recordPublishedAt": "2026-12-16",
+          "id": "epmc:MED:43228893",
+          "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound.",
+          "url": "https://doi.org/10.1038/s41551-026-01856-8",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:title",
@@ -246,28 +172,234 @@ window.RADAR_DATA = {
           ]
         },
         {
-          "id": "epmc:PPR:PPR1396573",
-          "title": "Selective Activation of Brain Mentalizing Network in Human-Robot Conversation",
-          "url": "https://doi.org/10.21203/rs.3.rs-11873310/v1",
-          "publishedAt": "2026-12-17T00:00:00Z",
-          "recordPublishedAt": "2026-12-17",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:abstract>=2",
-            "simulation:theory of mind"
-          ]
-        },
-        {
-          "id": "epmc:PPR:PPR1397535",
-          "title": "AIGC Assisted Generation of Cultural Animation IP and Storyboards Using Large Language Models Diffusion Models and Intuitionistic Fuzzy Decision Making",
-          "url": "https://doi.org/10.21203/rs.3.rs-11678946/v1",
-          "publishedAt": "2026-12-18T00:00:00Z",
-          "recordPublishedAt": "2026-12-18",
+          "id": "epmc:MED:43231506",
+          "title": "Validation of a Socratic AI Tutor for Oncology Education Using a Synthetic Multi-Large Language Model Panel: Predeployment Interrater Reliability Study.",
+          "url": "https://doi.org/10.2196/109176",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "recordPublishedAt": "2026-12-23",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:title",
-            "simulation:decision making",
             "simulation:decision-making"
+          ]
+        },
+        {
+          "id": "epmc:MED:43233526",
+          "title": "Artificial intelligence ethics in nursing education: A scoping review.",
+          "url": "https://doi.org/10.1016/j.nedt.2026.107582",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:MED:43239775",
+          "title": "Real-World Use and Perceptions of Large Language Models Among Emergency Physicians in the Context of International Governance Trends: Cross-Sectional Survey.",
+          "url": "https://doi.org/10.2196/96996",
+          "publishedAt": "2026-12-24T00:00:00Z",
+          "recordPublishedAt": "2026-12-24",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:decision-making"
+          ]
+        },
+        {
+          "id": "epmc:MED:43240128",
+          "title": "Psychological and cognitive antecedents of generative AI dependency: The moderating roles of efficiency and interaction motivations.",
+          "url": "https://doi.org/10.1016/j.actpsy.2026.108412",
+          "publishedAt": "2026-12-24T00:00:00Z",
+          "recordPublishedAt": "2026-12-24",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:MED:43241590",
+          "title": "VizPilot: Automated Onboarding for SVG-based Composite Visualizations using Multimodal LLMs.",
+          "url": "https://doi.org/10.1109/tvcg.2026.3767815",
+          "publishedAt": "2026-12-25T00:00:00Z",
+          "recordPublishedAt": "2026-12-25",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.35294",
+          "title": "Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View",
+          "url": "https://arxiv.org/abs/2612.35294v1",
+          "publishedAt": "2026-12-21T17:29:58Z",
+          "recordPublishedAt": "2026-12-21T17:29:58Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti",
+            "simulation:decision-making"
+          ]
+        },
+        {
+          "id": "arxiv:2612.35815",
+          "title": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
+          "url": "https://arxiv.org/abs/2612.35815v1",
+          "publishedAt": "2026-12-21T20:33:21Z",
+          "recordPublishedAt": "2026-12-21T20:33:21Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.37295",
+          "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.37295v1",
+          "publishedAt": "2026-12-22T15:31:12Z",
+          "recordPublishedAt": "2026-12-22T15:31:12Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.38295",
+          "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings",
+          "url": "https://arxiv.org/abs/2612.38295v1",
+          "publishedAt": "2026-12-23T04:24:21Z",
+          "recordPublishedAt": "2026-12-23T04:24:21Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.38319",
+          "title": "Context-induced functional states configure flexible computation in large language models",
+          "url": "https://arxiv.org/abs/2612.38319v1",
+          "publishedAt": "2026-12-23T04:49:23Z",
+          "recordPublishedAt": "2026-12-23T04:49:23Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.38771",
+          "title": "Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs",
+          "url": "https://arxiv.org/abs/2612.38771v1",
+          "publishedAt": "2026-12-23T10:15:27Z",
+          "recordPublishedAt": "2026-12-23T10:15:27Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.40457",
+          "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+          "url": "https://arxiv.org/abs/2612.40457v1",
+          "publishedAt": "2026-12-24T07:12:20Z",
+          "recordPublishedAt": "2026-12-24T07:12:20Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.40670",
+          "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
+          "url": "https://arxiv.org/abs/2612.40670v1",
+          "publishedAt": "2026-12-24T09:36:21Z",
+          "recordPublishedAt": "2026-12-24T09:36:21Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "arxiv:2612.40806",
+          "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+          "url": "https://arxiv.org/abs/2612.40806v1",
+          "publishedAt": "2026-12-24T11:23:54Z",
+          "recordPublishedAt": "2026-12-24T11:23:54Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti",
+            "simulation:decision-making"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1400547",
+          "title": "Generative AI can support shared decision-making: a randomized-controlled study of a multi-agent architecture for informed screening decisions",
+          "url": "https://doi.org/10.21203/rs.3.rs-11882842/v1",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:decision-making"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1400951",
+          "title": "Support or Substitution? A Longitudinal Study of Extraneous and Intrinsic Cognitive Offloading to ChatGPT",
+          "url": "https://doi.org/10.31234/6e2d2",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1401094",
+          "title": "Meta-Cognitive Reliability in Large Language Models: A Framework for Hallucination-Aware Reasoning and Trustworthy AI Deployment",
+          "url": "https://doi.org/10.20944/preprints202612.2405.v1",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti",
+            "simulation:decision-making"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1401559",
+          "title": "A short-lived assistant: Using LLMs to distinguish misinformation from truth about public science",
+          "url": "https://doi.org/10.21203/rs.3.rs-12089847/v1",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "recordPublishedAt": "2026-12-23",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1403098",
+          "title": "The Sycophancy Trap: How LLMs Amplify Cognitive Biases in Human-AI Interaction",
+          "url": "https://doi.org/10.31234/mmhk5",
+          "publishedAt": "2026-12-26T00:00:00Z",
+          "recordPublishedAt": "2026-12-26",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "simulation:cogniti"
           ]
         }
       ]
@@ -276,22 +408,29 @@ window.RADAR_DATA = {
       "id": "clinical",
       "title": "临床与心理健康 · Clinical & mental health",
       "question": "如何验证心理支持的安全性与真实临床效益？",
-      "signal": "过去 7 天检索样本 5 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 5,
+      "signal": "过去 7 天检索样本 12 条；仅在五个预设方向中按数量排序。",
+      "count": 12,
       "sourceIds": [
-        "epmc:MED:43192063",
-        "epmc:MED:43204865",
-        "epmc:MED:43216293",
-        "epmc:PPR:PPR1392910",
-        "epmc:PPR:PPR1397740"
+        "epmc:MED:43227854",
+        "epmc:MED:43228444",
+        "epmc:MED:43229590",
+        "epmc:MED:43231244",
+        "epmc:MED:43234929",
+        "epmc:MED:43236986",
+        "epmc:MED:43239755",
+        "epmc:MED:43239985",
+        "arxiv:2612.36246",
+        "arxiv:2612.38683",
+        "epmc:PPR:PPR1400900",
+        "epmc:PPR:PPR1401817"
       ],
       "papers": [
         {
-          "id": "epmc:MED:43192063",
-          "title": "The ChatGPT Effect on AI-Health Discourse on Reddit (2020-2026): Longitudinal Mixed Methods Analysis.",
-          "url": "https://doi.org/10.2196/108729",
-          "publishedAt": "2026-12-15T00:00:00Z",
-          "recordPublishedAt": "2026-12-15",
+          "id": "epmc:MED:43227854",
+          "title": "Exploring the experiences of using ChatGPT for mental health support among informal caregivers of older adults with Parkinson's disease.",
+          "url": "https://doi.org/10.1016/j.gerinurse.2026.104532",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:title",
@@ -299,55 +438,141 @@ window.RADAR_DATA = {
           ]
         },
         {
-          "id": "epmc:MED:43204865",
-          "title": "A Large Language Model-Powered Exposure Therapy Homework Assistant for Youth With Anxiety: Formative Evaluation Based on Clinician Feedback.",
-          "url": "https://doi.org/10.2196/103155",
-          "publishedAt": "2026-12-17T00:00:00Z",
-          "recordPublishedAt": "2026-12-17",
+          "id": "epmc:MED:43228444",
+          "title": "Artificial intelligence in quality improvement: a comparative analysis of large language model and expert-selected methods in psychology and psychiatry.",
+          "url": "https://doi.org/10.1136/bmjoq-2025-003814",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:title",
-            "clinical:anxiety",
-            "clinical:mental health"
-          ]
-        },
-        {
-          "id": "epmc:MED:43216293",
-          "title": "Natural language processing for predicting psychosis conversion in clinical high-risk individuals: Methodological evolution, translational barriers, and future directions.",
-          "url": "https://doi.org/10.1016/j.schres.2026.12.007",
-          "publishedAt": "2026-12-19T00:00:00Z",
-          "recordPublishedAt": "2026-12-19",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:abstract>=2",
             "clinical:psychiatr"
           ]
         },
         {
-          "id": "epmc:PPR:PPR1392910",
-          "title": "Revisiting Self-Determination Theory in Conversational AI for Youth Mental Health: A Qualitative Study of Need-Supportive and Need-Frustrating Interactions",
-          "url": "https://doi.org/10.21203/rs.3.rs-11810075/v1",
-          "publishedAt": "2026-12-15T00:00:00Z",
-          "recordPublishedAt": "2026-12-15",
+          "id": "epmc:MED:43229590",
+          "title": "Do large language models 'hallucinate' electric sheep? Phenomenology favours confabulation.",
+          "url": "https://doi.org/10.1093/brain/awag459",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "recordPublishedAt": "2026-12-23",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
-            "LLM-primary:abstract>=2",
-            "clinical:mental health",
-            "clinical:psychological need support"
+            "LLM-primary:title",
+            "clinical:psychiatr"
           ]
         },
         {
-          "id": "epmc:PPR:PPR1397740",
-          "title": "Digital journaling for wellbeing enhancement",
-          "url": "https://doi.org/10.31234/zmuf5",
-          "publishedAt": "2026-12-18T00:00:00Z",
-          "recordPublishedAt": "2026-12-18",
+          "id": "epmc:MED:43231244",
+          "title": "Population-Level Profiling of DSM-5 Depressive Symptom Language Among Twitter Users with Self-Reported ADHD or ASD: Exploratory Study Using Natural Language Processing and Statistical Analysis.",
+          "url": "https://doi.org/10.2196/106441",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "recordPublishedAt": "2026-12-23",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "clinical:depressi",
+            "clinical:suicid"
+          ]
+        },
+        {
+          "id": "epmc:MED:43234929",
+          "title": "Yes, ChatGPT (and other models) need a psychiatrist: parallels between experimental neuropsychiatry and AI alignment science.",
+          "url": "https://doi.org/10.1038/s44277-026-00076-x",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "recordPublishedAt": "2026-12-23",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "clinical:psychiatr"
+          ]
+        },
+        {
+          "id": "epmc:MED:43236986",
+          "title": "Large Language Models Versus Human Reference Standards in Plastic Surgery Patient Education: A Systematic Review.",
+          "url": "https://doi.org/10.1097/gox.0000000000008292",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "clinical:counseling"
+          ]
+        },
+        {
+          "id": "epmc:MED:43239755",
+          "title": "On-Device Large Language Models for Predicting Daily Mental Well-Being From Multimodal Smartphone Sensing and Social Media Data: Longitudinal Feasibility Study.",
+          "url": "https://doi.org/10.2196/91692",
+          "publishedAt": "2026-12-24T00:00:00Z",
+          "recordPublishedAt": "2026-12-24",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "clinical:mental health"
+          ]
+        },
+        {
+          "id": "epmc:MED:43239985",
+          "title": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review.",
+          "url": "https://doi.org/10.2196/108791",
+          "publishedAt": "2026-12-24T00:00:00Z",
+          "recordPublishedAt": "2026-12-24",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "clinical:mental health"
+          ]
+        },
+        {
+          "id": "arxiv:2612.36246",
+          "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+          "url": "https://arxiv.org/abs/2612.36246v2",
+          "publishedAt": "2026-12-22T04:19:40Z",
+          "recordPublishedAt": "2026-12-22T04:19:40Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "clinical:psychological counsel"
+          ]
+        },
+        {
+          "id": "arxiv:2612.38683",
+          "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+          "url": "https://arxiv.org/abs/2612.38683v1",
+          "publishedAt": "2026-12-23T09:21:56Z",
+          "recordPublishedAt": "2026-12-23T09:21:56Z",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "clinical:mental health",
+            "clinical:psychiatr",
+            "clinical:suicid"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1400900",
+          "title": "Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety",
+          "url": "https://doi.org/10.31234/j9uv9",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:abstract>=2",
             "clinical:anxiety",
             "clinical:depressi",
-            "clinical:mental health"
+            "clinical:mental health",
+            "clinical:suicid"
+          ]
+        },
+        {
+          "id": "epmc:PPR:PPR1401817",
+          "title": "Guidance and Counseling Students' Experiences of Using ChatGPT for Academic Text Writing: A Phenomenological Study at Universitas Negeri Gorontalo",
+          "url": "https://doi.org/10.20944/preprints202612.2596.v1",
+          "publishedAt": "2026-12-24T00:00:00Z",
+          "recordPublishedAt": "2026-12-24",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:title",
+            "clinical:counseling"
           ]
         }
       ]
@@ -356,52 +581,40 @@ window.RADAR_DATA = {
       "id": "education",
       "title": "教育与发展 · Education & development",
       "question": "学习与发展结果如何在真实环境中验证？",
-      "signal": "过去 7 天检索样本 3 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 3,
+      "signal": "过去 7 天检索样本 2 条；仅在五个预设方向中按数量排序。",
+      "count": 2,
       "sourceIds": [
-        "epmc:MED:43203154",
-        "epmc:MED:43211418",
-        "epmc:MED:43216455"
+        "epmc:PPR:PPR1400179",
+        "epmc:PPR:PPR1401562"
       ],
       "papers": [
         {
-          "id": "epmc:MED:43203154",
-          "title": "Performance of large language models on brazil's medical licensing examination: an evaluation using the revalida exam.",
-          "url": "https://doi.org/10.1080/10872981.2026.2697098",
-          "publishedAt": "2026-12-17T00:00:00Z",
-          "recordPublishedAt": "2026-12-17",
-          "dateBasis": "earliest_retrieved_version",
-          "matchedSignals": [
-            "LLM-primary:title",
-            "education:educati"
-          ]
-        },
-        {
-          "id": "epmc:MED:43211418",
-          "title": "Effects of generative AI modalities on nursing students' learning outcomes: A systematic review and meta-analysis of randomized controlled trials.",
-          "url": "https://doi.org/10.1016/j.nedt.2026.107562",
-          "publishedAt": "2026-12-16T00:00:00Z",
-          "recordPublishedAt": "2026-12-16",
+          "id": "epmc:PPR:PPR1400179",
+          "title": "An Explainable Cognitive Adaptive Tutoring Platform (CATP) Integrating a Cognitive Learner Digital Twin, Large Language Models, and Multimodal Educational Interaction",
+          "url": "https://doi.org/10.20944/preprints202612.2315.v1",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
             "LLM-primary:title",
             "education:educati",
             "education:learning outcome",
             "education:pedagog",
-            "education:student"
+            "education:student",
+            "education:tutor"
           ]
         },
         {
-          "id": "epmc:MED:43216455",
-          "title": "Academic stress, impulsivity, and loneliness in ChatGPT reliance among nursing students: A cross-sectional multigroup SEM study.",
-          "url": "https://doi.org/10.1016/j.nedt.2026.107564",
-          "publishedAt": "2026-12-16T00:00:00Z",
-          "recordPublishedAt": "2026-12-16",
+          "id": "epmc:PPR:PPR1401562",
+          "title": "Ontology Aware Intelligent Visual Pedagogy System: A Deterministic Architectural Framework for Semantic Concept Extraction and Automated Instructional Visualisation",
+          "url": "https://doi.org/10.21203/rs.3.rs-12210777/v1",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "recordPublishedAt": "2026-12-23",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
-            "LLM-primary:title",
+            "LLM-primary:abstract>=2",
             "education:educati",
-            "education:student"
+            "education:pedagog"
           ]
         }
       ]
@@ -410,35 +623,35 @@ window.RADAR_DATA = {
       "id": "methods",
       "title": "质性方法与可复现性 · Qualitative methods & reproducibility",
       "question": "如何审计质性编码、数据泄漏和复现流程？",
-      "signal": "过去 7 天检索样本 2 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
+      "signal": "过去 7 天检索样本 2 条；仅在五个预设方向中按数量排序。",
       "count": 2,
       "sourceIds": [
-        "epmc:MED:43194520",
-        "epmc:PPR:PPR1398163"
+        "epmc:MED:43226747",
+        "epmc:PPR:PPR1401533"
       ],
       "papers": [
         {
-          "id": "epmc:MED:43194520",
-          "title": "A Pilot Evaluation of ChatGPT-Generated Pediatric Neurology Consultation Recommendations in the Emergency Department.",
-          "url": "https://doi.org/10.1097/pec.0000000000003776",
-          "publishedAt": "2026-12-16T00:00:00Z",
-          "recordPublishedAt": "2026-12-16",
+          "id": "epmc:MED:43226747",
+          "title": "Shadow AI and Patient-Data Governance in Hospital Nursing: Multistakeholder Qualitative Study Using the Theory of Workarounds.",
+          "url": "https://doi.org/10.2196/109146",
+          "publishedAt": "2026-12-22T00:00:00Z",
+          "recordPublishedAt": "2026-12-22",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
-            "LLM-primary:title",
+            "LLM-primary:abstract>=2",
             "methods:qualitative",
             "methods:thematic analys"
           ]
         },
         {
-          "id": "epmc:PPR:PPR1398163",
-          "title": "A Hypothetical Three-Stage Model of Sensory Augmentation Learning: Qualitative Evidence from a Six-Week feelSpace Belt Training",
-          "url": "https://doi.org/10.12688/f1000research.194397.1",
-          "publishedAt": "2026-12-19T00:00:00Z",
-          "recordPublishedAt": "2026-12-19",
+          "id": "epmc:PPR:PPR1401533",
+          "title": "Evaluating Patient Safety and Information Quality of Generative AI Chatbots for Takotsubo Syndrome: A Cross-Sectional Benchmarking Study",
+          "url": "https://doi.org/10.21203/rs.3.rs-11374547/v1",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "recordPublishedAt": "2026-12-23",
           "dateBasis": "earliest_retrieved_version",
           "matchedSignals": [
-            "LLM-primary:abstract>=2",
+            "LLM-primary:title",
             "methods:qualitative"
           ]
         }
@@ -448,10 +661,25 @@ window.RADAR_DATA = {
       "id": "measurement",
       "title": "心理测量 · Psychometrics",
       "question": "量表、人格与偏差测量是否具有构念效度？",
-      "signal": "过去 7 天检索样本 0 条；仅在五个预设方向中按数量排序。 来源覆盖不完整。",
-      "count": 0,
-      "sourceIds": [],
-      "papers": []
+      "signal": "过去 7 天检索样本 1 条；仅在五个预设方向中按数量排序。",
+      "count": 1,
+      "sourceIds": [
+        "epmc:PPR:PPR1403190"
+      ],
+      "papers": [
+        {
+          "id": "epmc:PPR:PPR1403190",
+          "title": "PsychAI: An Open-Source Data Science Toolkit for Psychology Researchers",
+          "url": "https://doi.org/10.31234/sftna",
+          "publishedAt": "2026-12-27T00:00:00Z",
+          "recordPublishedAt": "2026-12-27",
+          "dateBasis": "earliest_retrieved_version",
+          "matchedSignals": [
+            "LLM-primary:abstract>=2",
+            "measurement:psychometr"
+          ]
+        }
+      ]
     }
   ],
   "methodology": [
@@ -464,14 +692,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-27T12:42:28Z",
-  "weeklyCoverage": "partial",
-  "lastCompleteWeeklyAt": "2026-12-15T00:38:49Z",
+  "lastCompleteDailyAt": "2026-12-28T15:39:28Z",
+  "weeklyCoverage": "complete",
+  "lastCompleteWeeklyAt": "2026-12-28T15:39:28Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
-    "deduplicatedRecords": 494,
-    "eligibleRecords": 109,
+    "deduplicatedRecords": 493,
+    "eligibleRecords": 110,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -491,8 +719,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-28T12:42:28Z",
-    "windowEnd": "2026-12-27T12:42:28Z",
+    "windowStart": "2026-09-29T15:39:28Z",
+    "windowEnd": "2026-12-28T15:39:28Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -501,8 +729,8 @@ window.RADAR_DATA = {
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
     "recordsFetched": 500,
-    "deduplicatedRecords": 494,
-    "eligibleRecords": 109,
+    "deduplicatedRecords": 493,
+    "eligibleRecords": 110,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -522,17 +750,17 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-28T12:42:28Z",
-    "windowEnd": "2026-12-27T12:42:28Z",
+    "windowStart": "2026-09-29T15:39:28Z",
+    "windowEnd": "2026-12-28T15:39:28Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
     }
   },
   "weeklySample": {
-    "recordsFetched": 300,
-    "deduplicatedRecords": 298,
-    "eligibleRecords": 25,
+    "recordsFetched": 500,
+    "deduplicatedRecords": 493,
+    "eligibleRecords": 110,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -546,19 +774,19 @@ window.RADAR_DATA = {
       },
       {
         "source": "arXiv",
-        "state": "error",
-        "count": null,
-        "limitReached": false
+        "state": "ok",
+        "count": 200,
+        "limitReached": true
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-12-14T14:19:14Z",
-    "windowEnd": "2026-12-21T14:19:14Z",
+    "windowStart": "2026-12-21T15:39:28Z",
+    "windowEnd": "2026-12-28T15:39:28Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
     },
-    "weeklyRecords": 21
+    "weeklyRecords": 38
   },
   "weeklyPolicyVersion": "1.1.0"
 };
