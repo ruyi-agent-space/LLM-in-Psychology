@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-12-28T15:39:28Z",
-  "dailyUpdatedAt": "2026-12-28T15:39:28Z",
+  "lastAttemptAt": "2026-12-29T14:36:08Z",
+  "dailyUpdatedAt": "2026-12-29T14:36:08Z",
   "weeklyUpdatedAt": "2026-12-28T15:39:28Z",
   "status": {
     "state": "ok",
@@ -10,71 +10,35 @@
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-28T15:39:28Z"
+        "lastAttemptAt": "2026-12-29T14:36:08Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-28T15:39:28Z"
+        "lastAttemptAt": "2026-12-29T14:36:08Z"
       }
     ]
   },
   "daily": [
     {
-      "id": "arxiv:2612.38683",
-      "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
-      "url": "https://arxiv.org/abs/2612.38683v1",
-      "publishedAt": "2026-12-23T09:21:56Z",
-      "recordPublishedAt": "2026-12-23T09:21:56Z",
-      "updatedAt": "2026-12-23T09:21:56Z",
-      "type": "preprint",
-      "source": "arXiv",
-      "theme": "clinical",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "arxiv:2612.38683",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.38683v1",
-          "publishedAt": "2026-12-23T09:21:56Z",
-          "type": "preprint"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:title",
-        "clinical:mental health",
-        "clinical:psychiatr",
-        "clinical:suicid"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "epmc:PPR:PPR1403098",
-      "title": "The Sycophancy Trap: How LLMs Amplify Cognitive Biases in Human-AI Interaction",
-      "url": "https://doi.org/10.31234/mmhk5",
-      "publishedAt": "2026-12-26T00:00:00Z",
-      "recordPublishedAt": "2026-12-26",
+      "id": "epmc:MED:43250062",
+      "title": "A cognition-aware large language model framework for student cognitive profiling and personalized learning feedback in higher education and online learning. ",
+      "url": "https://doi.org/10.1371/journal.pone.0354648",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "recordPublishedAt": "2026-12-28",
       "updatedAt": null,
-      "type": "preprint",
+      "type": "paper",
       "source": "Europe PMC",
       "theme": "simulation",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:PPR:PPR1403098",
+          "id": "epmc:MED:43250062",
           "source": "Europe PMC",
-          "url": "https://doi.org/10.31234/mmhk5",
-          "publishedAt": "2026-12-26",
-          "type": "preprint"
-        },
-        {
-          "id": "epmc:PPR:PPR1403099",
-          "source": "Europe PMC",
-          "url": "https://doi.org/10.31234/mmhk5_v1",
-          "publishedAt": "2026-12-26",
-          "type": "preprint"
+          "url": "https://doi.org/10.1371/journal.pone.0354648",
+          "publishedAt": "2026-12-28",
+          "type": "paper"
         }
       ],
       "matchedSignals": [
@@ -85,32 +49,56 @@
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
-      "id": "epmc:PPR:PPR1400179",
-      "title": "An Explainable Cognitive Adaptive Tutoring Platform (CATP) Integrating a Cognitive Learner Digital Twin, Large Language Models, and Multimodal Educational Interaction",
-      "url": "https://doi.org/10.20944/preprints202612.2315.v1",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "recordPublishedAt": "2026-12-22",
+      "id": "epmc:MED:43245121",
+      "title": "Professional Users' Perceptions of an AI-Based Psychotherapy Simulator for Early Training Contexts: Naturalistic Pilot Evaluation.",
+      "url": "https://doi.org/10.2196/105351",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "recordPublishedAt": "2026-12-28",
       "updatedAt": null,
-      "type": "preprint",
+      "type": "paper",
       "source": "Europe PMC",
-      "theme": "education",
+      "theme": "clinical",
       "dateBasis": "earliest_retrieved_version",
       "versions": [
         {
-          "id": "epmc:PPR:PPR1400179",
+          "id": "epmc:MED:43245121",
           "source": "Europe PMC",
-          "url": "https://doi.org/10.20944/preprints202612.2315.v1",
-          "publishedAt": "2026-12-22",
+          "url": "https://doi.org/10.2196/105351",
+          "publishedAt": "2026-12-28",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:abstract>=2",
+        "clinical:psychotherap"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
+    {
+      "id": "epmc:PPR:PPR1403846",
+      "title": "Can We Really Leverage AI-Assisted Automatic Item Generation for Psychological Scale Development?",
+      "url": "https://doi.org/10.31234/osf.io/694pe_v2",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "recordPublishedAt": "2026-12-28",
+      "updatedAt": null,
+      "type": "preprint",
+      "source": "Europe PMC",
+      "theme": "measurement",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:PPR:PPR1403846",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.31234/osf.io/694pe_v2",
+          "publishedAt": "2026-12-28",
           "type": "preprint"
         }
       ],
       "matchedSignals": [
-        "LLM-primary:title",
-        "education:educati",
-        "education:learning outcome",
-        "education:pedagog",
-        "education:student",
-        "education:tutor"
+        "LLM-primary:abstract>=2",
+        "measurement:psychological scale",
+        "measurement:psychometr"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -692,14 +680,14 @@
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-28T15:39:28Z",
+  "lastCompleteDailyAt": "2026-12-29T14:36:08Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-12-28T15:39:28Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
     "deduplicatedRecords": 493,
-    "eligibleRecords": 110,
+    "eligibleRecords": 112,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -719,8 +707,8 @@
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-29T15:39:28Z",
-    "windowEnd": "2026-12-28T15:39:28Z",
+    "windowStart": "2026-09-30T14:36:08Z",
+    "windowEnd": "2026-12-29T14:36:08Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -730,7 +718,7 @@
   "dailySample": {
     "recordsFetched": 500,
     "deduplicatedRecords": 493,
-    "eligibleRecords": 110,
+    "eligibleRecords": 112,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -750,8 +738,8 @@
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-09-29T15:39:28Z",
-    "windowEnd": "2026-12-28T15:39:28Z",
+    "windowStart": "2026-09-30T14:36:08Z",
+    "windowEnd": "2026-12-29T14:36:08Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
