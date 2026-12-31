@@ -1,6 +1,6 @@
 window.RADAR_DATA = {
-  "lastAttemptAt": "2026-12-30T13:42:47Z",
-  "dailyUpdatedAt": "2026-12-30T13:42:47Z",
+  "lastAttemptAt": "2026-12-31T13:55:52Z",
+  "dailyUpdatedAt": "2026-12-31T13:55:52Z",
   "weeklyUpdatedAt": "2026-12-28T15:39:28Z",
   "status": {
     "state": "ok",
@@ -10,13 +10,13 @@ window.RADAR_DATA = {
         "source": "Europe PMC",
         "state": "ok",
         "count": 300,
-        "lastAttemptAt": "2026-12-30T13:42:47Z"
+        "lastAttemptAt": "2026-12-31T13:55:52Z"
       },
       {
         "source": "arXiv",
         "state": "ok",
         "count": 200,
-        "lastAttemptAt": "2026-12-30T13:42:47Z"
+        "lastAttemptAt": "2026-12-31T13:55:52Z"
       }
     ]
   },
@@ -49,6 +49,34 @@ window.RADAR_DATA = {
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
     },
     {
+      "id": "epmc:MED:43258127",
+      "title": "Evaluating the Use of an AI Ambient Scribe in a Swiss Psychiatric Clinic-Efficiency, Documentation Quality, and Therapeutic Alliance: Protocol for a Nonrandomized Controlled Trial. ",
+      "url": "https://doi.org/10.2196/111815",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "recordPublishedAt": "2026-12-30",
+      "updatedAt": null,
+      "type": "paper",
+      "source": "Europe PMC",
+      "theme": "clinical",
+      "dateBasis": "earliest_retrieved_version",
+      "versions": [
+        {
+          "id": "epmc:MED:43258127",
+          "source": "Europe PMC",
+          "url": "https://doi.org/10.2196/111815",
+          "publishedAt": "2026-12-30",
+          "type": "paper"
+        }
+      ],
+      "matchedSignals": [
+        "LLM-primary:abstract>=2",
+        "clinical:mental health",
+        "clinical:psychiatr"
+      ],
+      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
+      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
+    },
+    {
       "id": "epmc:PMC:PMC13917546",
       "title": "Exploring the association between ChatGPT use and learning motivation among medical and health sciences students: a cross-sectional study in Saudi Arabia",
       "url": "https://europepmc.org/article/PMC/PMC13917546",
@@ -71,33 +99,6 @@ window.RADAR_DATA = {
       "matchedSignals": [
         "LLM-primary:title",
         "education:student"
-      ],
-      "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
-      "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
-    },
-    {
-      "id": "epmc:PMC:PMC13918500",
-      "title": "Do Demographic Cues Alter Large Language Model Recommendations in Child and Adolescent Psychiatry? A Preregistered Factorial Vignette Audit",
-      "url": "https://europepmc.org/article/PMC/PMC13918500",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "recordPublishedAt": "2026-12-30",
-      "updatedAt": null,
-      "type": "paper",
-      "source": "Europe PMC",
-      "theme": "clinical",
-      "dateBasis": "earliest_retrieved_version",
-      "versions": [
-        {
-          "id": "epmc:PMC:PMC13918500",
-          "source": "Europe PMC",
-          "url": "https://europepmc.org/article/PMC/PMC13918500",
-          "publishedAt": "2026-12-30",
-          "type": "paper"
-        }
-      ],
-      "matchedSignals": [
-        "LLM-primary:title",
-        "clinical:psychiatr"
       ],
       "reason": "公开元数据筛选：LLM为主要主题，并匹配心理学过程/任务；按样本内最早已知日期与标题相关信号排序，优先方向多样性。",
       "caution": "仅元数据筛选，不是质量评审；预印本可能未经同行评审，临床结论需独立验证。"
@@ -679,14 +680,14 @@ window.RADAR_DATA = {
     "来源全部可用只表示配置来源请求成功，不等于全领域完整覆盖。人工综述、挑战和图谱独立维护，自动任务不改写结论。"
   ],
   "dailyCoverage": "complete",
-  "lastCompleteDailyAt": "2026-12-30T13:42:47Z",
+  "lastCompleteDailyAt": "2026-12-31T13:55:52Z",
   "weeklyCoverage": "complete",
   "lastCompleteWeeklyAt": "2026-12-28T15:39:28Z",
   "screeningVersion": "1.1.0",
   "attemptCoverage": {
     "recordsFetched": 500,
-    "deduplicatedRecords": 494,
-    "eligibleRecords": 107,
+    "deduplicatedRecords": 496,
+    "eligibleRecords": 94,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -706,8 +707,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-10-01T13:42:47Z",
-    "windowEnd": "2026-12-30T13:42:47Z",
+    "windowStart": "2026-10-02T13:55:52Z",
+    "windowEnd": "2026-12-31T13:55:52Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
@@ -716,8 +717,8 @@ window.RADAR_DATA = {
   "dailyPolicyVersion": "1.1.0",
   "dailySample": {
     "recordsFetched": 500,
-    "deduplicatedRecords": 494,
-    "eligibleRecords": 107,
+    "deduplicatedRecords": 496,
+    "eligibleRecords": 94,
     "sourceLimits": {
       "Europe PMC": 300,
       "arXiv": 200
@@ -737,8 +738,8 @@ window.RADAR_DATA = {
       }
     ],
     "dateBasis": "earliest retrieved version; earlier unobserved versions may exist",
-    "windowStart": "2026-10-01T13:42:47Z",
-    "windowEnd": "2026-12-30T13:42:47Z",
+    "windowStart": "2026-10-02T13:55:52Z",
+    "windowEnd": "2026-12-31T13:55:52Z",
     "queries": {
       "Europe PMC": "(large language model OR large language models OR ChatGPT) AND (psychology OR mental OR cognitive OR personality OR education OR qualitative), FIRST_PDATE within 90 days",
       "arXiv": "(large language model OR ChatGPT) AND (psychology OR mental health OR cognitive OR personality OR education OR qualitative), submittedDate descending"
